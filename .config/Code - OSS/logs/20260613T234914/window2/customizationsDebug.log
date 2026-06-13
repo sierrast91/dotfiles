@@ -1,0 +1,653 @@
+2026-06-13 23:55:00.928 [info] 
+2026-06-13 23:55:00.928 [info] === Customizations Snapshot ===
+2026-06-13 23:55:00.928 [info]   Root: (none)
+2026-06-13 23:55:00.928 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:00.928 [info] 
+2026-06-13 23:55:00.928 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:00.928 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:00.932 [info]   agents                0      0      0       0
+2026-06-13 23:55:00.935 [info]   skills                0      0      0       0
+2026-06-13 23:55:01.004 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.014 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.015 [info] 
+2026-06-13 23:55:01.015 [info]   -- agents --
+2026-06-13 23:55:01.015 [info]      Search paths:
+2026-06-13 23:55:01.015 [info]        [local] /home/sy/dev/clang/c_web/.github/agents
+2026-06-13 23:55:01.015 [info]        [local] /home/sy/dev/clang/c_web/.claude/agents
+2026-06-13 23:55:01.015 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.015 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.015 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.063 [info] 
+2026-06-13 23:55:01.063 [info]   -- skills --
+2026-06-13 23:55:01.063 [info]      Search paths:
+2026-06-13 23:55:01.063 [info]        [local] /home/sy/dev/clang/c_web/.agents/skills
+2026-06-13 23:55:01.063 [info]        [local] /home/sy/dev/clang/c_web/.github/skills
+2026-06-13 23:55:01.064 [info]        [local] /home/sy/dev/clang/c_web/.claude/skills
+2026-06-13 23:55:01.064 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.064 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.064 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.090 [info] 
+2026-06-13 23:55:01.090 [info]   -- instructions --
+2026-06-13 23:55:01.090 [info]      Search paths:
+2026-06-13 23:55:01.090 [info]        [local] /home/sy/dev/clang/c_web/.github/instructions
+2026-06-13 23:55:01.090 [info]        [local] /home/sy/dev/clang/c_web/.claude/rules
+2026-06-13 23:55:01.090 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.091 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.091 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.108 [info] 
+2026-06-13 23:55:01.109 [info]   -- hooks --
+2026-06-13 23:55:01.109 [info]      Search paths:
+2026-06-13 23:55:01.109 [info]        [local] /home/sy/dev/clang/c_web/.github/hooks
+2026-06-13 23:55:01.109 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.116 [info] 
+2026-06-13 23:55:01.116 [info]   -- MCP Servers (0) --
+2026-06-13 23:55:01.116 [info]      (none registered)
+2026-06-13 23:55:01.116 [info] 
+2026-06-13 23:55:01.116 [info] 
+2026-06-13 23:55:01.116 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.116 [info]   Root: /home/sy/dev/clang/c_web
+2026-06-13 23:55:01.117 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.117 [info] 
+2026-06-13 23:55:01.117 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.117 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.124 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.127 [info]   skills                0      0      0       0
+2026-06-13 23:55:01.129 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.130 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.130 [info] 
+2026-06-13 23:55:01.130 [info]   -- agents --
+2026-06-13 23:55:01.130 [info]      Search paths:
+2026-06-13 23:55:01.131 [info]        [local] /home/sy/dev/clang/c_web/.github/agents
+2026-06-13 23:55:01.131 [info]        [local] /home/sy/dev/clang/c_web/.claude/agents
+2026-06-13 23:55:01.131 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.131 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.131 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.132 [info] 
+2026-06-13 23:55:01.132 [info]   -- skills --
+2026-06-13 23:55:01.132 [info]      Search paths:
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/dev/clang/c_web/.agents/skills
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/dev/clang/c_web/.github/skills
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/dev/clang/c_web/.claude/skills
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.133 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.135 [info] 
+2026-06-13 23:55:01.136 [info]   -- instructions --
+2026-06-13 23:55:01.136 [info]      Search paths:
+2026-06-13 23:55:01.136 [info]        [local] /home/sy/dev/clang/c_web/.github/instructions
+2026-06-13 23:55:01.136 [info]        [local] /home/sy/dev/clang/c_web/.claude/rules
+2026-06-13 23:55:01.136 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.136 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.136 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.138 [info] 
+2026-06-13 23:55:01.138 [info]   -- hooks --
+2026-06-13 23:55:01.138 [info]      Search paths:
+2026-06-13 23:55:01.138 [info]        [local] /home/sy/dev/clang/c_web/.github/hooks
+2026-06-13 23:55:01.138 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.139 [info] 
+2026-06-13 23:55:01.139 [info]   -- MCP Servers (0) --
+2026-06-13 23:55:01.139 [info]      (none registered)
+2026-06-13 23:55:01.139 [info] 
+2026-06-13 23:55:01.284 [info] 
+2026-06-13 23:55:01.284 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.284 [info]   Root: /home/sy/dev/clang/c_web
+2026-06-13 23:55:01.284 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.284 [info] 
+2026-06-13 23:55:01.284 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.284 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.290 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.291 [info]   skills                0      0      0       0
+2026-06-13 23:55:01.292 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.293 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.293 [info] 
+2026-06-13 23:55:01.293 [info]   -- agents --
+2026-06-13 23:55:01.293 [info]      Search paths:
+2026-06-13 23:55:01.293 [info]        [local] /home/sy/dev/clang/c_web/.github/agents
+2026-06-13 23:55:01.293 [info]        [local] /home/sy/dev/clang/c_web/.claude/agents
+2026-06-13 23:55:01.293 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.293 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.293 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.294 [info] 
+2026-06-13 23:55:01.294 [info]   -- skills --
+2026-06-13 23:55:01.294 [info]      Search paths:
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/dev/clang/c_web/.agents/skills
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/dev/clang/c_web/.github/skills
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/dev/clang/c_web/.claude/skills
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.294 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.295 [info] 
+2026-06-13 23:55:01.295 [info]   -- instructions --
+2026-06-13 23:55:01.295 [info]      Search paths:
+2026-06-13 23:55:01.295 [info]        [local] /home/sy/dev/clang/c_web/.github/instructions
+2026-06-13 23:55:01.295 [info]        [local] /home/sy/dev/clang/c_web/.claude/rules
+2026-06-13 23:55:01.295 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.295 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.295 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.296 [info] 
+2026-06-13 23:55:01.296 [info]   -- hooks --
+2026-06-13 23:55:01.296 [info]      Search paths:
+2026-06-13 23:55:01.296 [info]        [local] /home/sy/dev/clang/c_web/.github/hooks
+2026-06-13 23:55:01.296 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.297 [info] 
+2026-06-13 23:55:01.297 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:01.297 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:01.297 [info] 
+2026-06-13 23:55:01.763 [info] 
+2026-06-13 23:55:01.763 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.763 [info]   Root: /home/sy/dev
+2026-06-13 23:55:01.763 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.763 [info] 
+2026-06-13 23:55:01.763 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.763 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.786 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.819 [info]   skills                0      0      0       0
+2026-06-13 23:55:01.829 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.830 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.830 [info] 
+2026-06-13 23:55:01.830 [info]   -- agents --
+2026-06-13 23:55:01.830 [info]      Search paths:
+2026-06-13 23:55:01.830 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:01.830 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:01.831 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.831 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.831 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.838 [info] 
+2026-06-13 23:55:01.838 [info]   -- skills --
+2026-06-13 23:55:01.839 [info]      Search paths:
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.839 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.848 [info] 
+2026-06-13 23:55:01.848 [info]   -- instructions --
+2026-06-13 23:55:01.849 [info]      Search paths:
+2026-06-13 23:55:01.849 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:01.849 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:01.849 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.849 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.849 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.853 [info] 
+2026-06-13 23:55:01.853 [info]   -- hooks --
+2026-06-13 23:55:01.854 [info]      Search paths:
+2026-06-13 23:55:01.854 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:01.854 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.856 [info] 
+2026-06-13 23:55:01.856 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:01.856 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:01.856 [info] 
+2026-06-13 23:55:01.856 [info] 
+2026-06-13 23:55:01.856 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.856 [info]   Root: /home/sy/dev
+2026-06-13 23:55:01.856 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.856 [info] 
+2026-06-13 23:55:01.856 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.856 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.859 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.862 [info]   skills                0      0     10      10
+2026-06-13 23:55:01.863 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.864 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.864 [info] 
+2026-06-13 23:55:01.864 [info]   -- agents --
+2026-06-13 23:55:01.864 [info]      Search paths:
+2026-06-13 23:55:01.864 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:01.864 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:01.864 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.864 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.864 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.865 [info] 
+2026-06-13 23:55:01.865 [info]   -- skills --
+2026-06-13 23:55:01.865 [info]      Search paths:
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.865 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.872 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:01.872 [info]      Found 10 item(s):
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:01.872 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:01.872 [info] 
+2026-06-13 23:55:01.872 [info]   -- instructions --
+2026-06-13 23:55:01.872 [info]      Search paths:
+2026-06-13 23:55:01.872 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:01.872 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:01.872 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.872 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.872 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.881 [info] 
+2026-06-13 23:55:01.881 [info]   -- hooks --
+2026-06-13 23:55:01.881 [info]      Search paths:
+2026-06-13 23:55:01.881 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:01.881 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.882 [info] 
+2026-06-13 23:55:01.882 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:01.882 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:01.882 [info] 
+2026-06-13 23:55:01.951 [info] 
+2026-06-13 23:55:01.951 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.951 [info]   Root: /home/sy/dev
+2026-06-13 23:55:01.951 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.951 [info] 
+2026-06-13 23:55:01.951 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.951 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.959 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.966 [info]   skills                0      0     10      10
+2026-06-13 23:55:01.971 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.972 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.972 [info] 
+2026-06-13 23:55:01.972 [info]   -- agents --
+2026-06-13 23:55:01.972 [info]      Search paths:
+2026-06-13 23:55:01.972 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:01.973 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:01.973 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.973 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.973 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.975 [info] 
+2026-06-13 23:55:01.975 [info]   -- skills --
+2026-06-13 23:55:01.975 [info]      Search paths:
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.975 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.977 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:01.978 [info]      Found 10 item(s):
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:01.978 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:01.979 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:01.979 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:01.979 [info] 
+2026-06-13 23:55:01.979 [info]   -- instructions --
+2026-06-13 23:55:01.979 [info]      Search paths:
+2026-06-13 23:55:01.979 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:01.979 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:01.979 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.979 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.979 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.985 [info] 
+2026-06-13 23:55:01.985 [info]   -- hooks --
+2026-06-13 23:55:01.985 [info]      Search paths:
+2026-06-13 23:55:01.985 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:01.986 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:01.987 [info] 
+2026-06-13 23:55:01.987 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:01.987 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:01.987 [info] 
+2026-06-13 23:55:01.987 [info] 
+2026-06-13 23:55:01.987 [info] === Customizations Snapshot ===
+2026-06-13 23:55:01.987 [info]   Root: /home/sy/dev
+2026-06-13 23:55:01.987 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:01.988 [info] 
+2026-06-13 23:55:01.988 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:01.988 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:01.990 [info]   agents                0      0      0       0
+2026-06-13 23:55:01.991 [info]   skills                0      0     10      10
+2026-06-13 23:55:01.992 [info]   instructions          0      0      0       0
+2026-06-13 23:55:01.993 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:01.993 [info] 
+2026-06-13 23:55:01.993 [info]   -- agents --
+2026-06-13 23:55:01.993 [info]      Search paths:
+2026-06-13 23:55:01.993 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:01.993 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:01.993 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:01.993 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:01.993 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.994 [info] 
+2026-06-13 23:55:01.994 [info]   -- skills --
+2026-06-13 23:55:01.994 [info]      Search paths:
+2026-06-13 23:55:01.994 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:01.994 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:01.994 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:01.994 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:01.994 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:01.995 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:01.995 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:01.996 [info]      Found 10 item(s):
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:01.996 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:01.996 [info] 
+2026-06-13 23:55:01.996 [info]   -- instructions --
+2026-06-13 23:55:01.996 [info]      Search paths:
+2026-06-13 23:55:01.996 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:01.996 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:01.996 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:01.996 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:01.996 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:01.998 [info] 
+2026-06-13 23:55:01.998 [info]   -- hooks --
+2026-06-13 23:55:01.998 [info]      Search paths:
+2026-06-13 23:55:01.998 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:01.998 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:02.008 [info] 
+2026-06-13 23:55:02.008 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:02.008 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:02.008 [info] 
+2026-06-13 23:55:02.069 [info] 
+2026-06-13 23:55:02.069 [info] === Customizations Snapshot ===
+2026-06-13 23:55:02.069 [info]   Root: /home/sy/dev
+2026-06-13 23:55:02.069 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:02.069 [info] 
+2026-06-13 23:55:02.069 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:02.069 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:02.117 [info]   agents                0      0      0       0
+2026-06-13 23:55:02.127 [info]   skills                0      0     10      10
+2026-06-13 23:55:02.128 [info]   instructions          0      0      0       0
+2026-06-13 23:55:02.129 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:02.129 [info] 
+2026-06-13 23:55:02.129 [info]   -- agents --
+2026-06-13 23:55:02.129 [info]      Search paths:
+2026-06-13 23:55:02.129 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:02.129 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:02.129 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:02.129 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:02.129 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.130 [info] 
+2026-06-13 23:55:02.130 [info]   -- skills --
+2026-06-13 23:55:02.130 [info]      Search paths:
+2026-06-13 23:55:02.130 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:02.130 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:02.130 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:02.130 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:02.131 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:02.131 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:02.132 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:02.132 [info]      Found 10 item(s):
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:02.133 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:02.134 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:02.134 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:02.134 [info] 
+2026-06-13 23:55:02.134 [info]   -- instructions --
+2026-06-13 23:55:02.134 [info]      Search paths:
+2026-06-13 23:55:02.134 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:02.134 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:02.134 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:02.134 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:02.135 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.137 [info] 
+2026-06-13 23:55:02.137 [info]   -- hooks --
+2026-06-13 23:55:02.137 [info]      Search paths:
+2026-06-13 23:55:02.137 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:02.137 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:02.141 [info] 
+2026-06-13 23:55:02.141 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:02.141 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:02.141 [info] 
+2026-06-13 23:55:02.141 [info] 
+2026-06-13 23:55:02.142 [info] === Customizations Snapshot ===
+2026-06-13 23:55:02.142 [info]   Root: /home/sy/dev
+2026-06-13 23:55:02.142 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:02.142 [info] 
+2026-06-13 23:55:02.142 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:02.142 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:02.144 [info]   agents                0      0      0       0
+2026-06-13 23:55:02.145 [info]   skills                0      0     10      10
+2026-06-13 23:55:02.147 [info]   instructions          0      0      0       0
+2026-06-13 23:55:02.147 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:02.147 [info] 
+2026-06-13 23:55:02.148 [info]   -- agents --
+2026-06-13 23:55:02.148 [info]      Search paths:
+2026-06-13 23:55:02.148 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:02.148 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:02.148 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:02.148 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:02.148 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.149 [info] 
+2026-06-13 23:55:02.149 [info]   -- skills --
+2026-06-13 23:55:02.150 [info]      Search paths:
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:02.150 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:02.155 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:02.155 [info]      Found 10 item(s):
+2026-06-13 23:55:02.155 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:02.155 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:02.156 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:02.156 [info] 
+2026-06-13 23:55:02.156 [info]   -- instructions --
+2026-06-13 23:55:02.157 [info]      Search paths:
+2026-06-13 23:55:02.157 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:02.157 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:02.157 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:02.157 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:02.157 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.159 [info] 
+2026-06-13 23:55:02.159 [info]   -- hooks --
+2026-06-13 23:55:02.159 [info]      Search paths:
+2026-06-13 23:55:02.159 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:02.159 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:02.168 [info] 
+2026-06-13 23:55:02.168 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:02.168 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:02.168 [info] 
+2026-06-13 23:55:02.379 [info] 
+2026-06-13 23:55:02.380 [info] === Customizations Snapshot ===
+2026-06-13 23:55:02.380 [info]   Root: /home/sy/dev
+2026-06-13 23:55:02.380 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:02.380 [info] 
+2026-06-13 23:55:02.380 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:02.381 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:02.388 [info]   agents                0      0      0       0
+2026-06-13 23:55:02.390 [info]   skills                0      0     10      10
+2026-06-13 23:55:02.393 [info]   instructions          0      0      0       0
+2026-06-13 23:55:02.394 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:02.394 [info] 
+2026-06-13 23:55:02.395 [info]   -- agents --
+2026-06-13 23:55:02.395 [info]      Search paths:
+2026-06-13 23:55:02.395 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:02.396 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:02.396 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:02.396 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:02.397 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.399 [info] 
+2026-06-13 23:55:02.400 [info]   -- skills --
+2026-06-13 23:55:02.400 [info]      Search paths:
+2026-06-13 23:55:02.400 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:02.400 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:02.400 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:02.401 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:02.401 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:02.401 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:02.404 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:02.404 [info]      Found 10 item(s):
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:02.404 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:02.405 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:02.405 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:02.405 [info] 
+2026-06-13 23:55:02.405 [info]   -- instructions --
+2026-06-13 23:55:02.405 [info]      Search paths:
+2026-06-13 23:55:02.405 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:02.405 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:02.405 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:02.405 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:02.405 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:02.408 [info] 
+2026-06-13 23:55:02.409 [info]   -- hooks --
+2026-06-13 23:55:02.409 [info]      Search paths:
+2026-06-13 23:55:02.409 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:02.409 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:02.410 [info] 
+2026-06-13 23:55:02.411 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:02.411 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:02.411 [info] 
+2026-06-13 23:55:02.619 [info] 
+2026-06-13 23:55:02.619 [info] === Customizations Snapshot ===
+2026-06-13 23:55:02.619 [info]   Root: /home/sy/dev
+2026-06-13 23:55:02.619 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:02.619 [info] 
+2026-06-13 23:55:02.619 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:02.619 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:03.229 [info]   agents                0      0      0       0
+2026-06-13 23:55:03.233 [info]   skills                0      0     10      10
+2026-06-13 23:55:03.235 [info]   instructions          0      0      0       0
+2026-06-13 23:55:03.236 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:03.236 [info] 
+2026-06-13 23:55:03.236 [info]   -- agents --
+2026-06-13 23:55:03.237 [info]      Search paths:
+2026-06-13 23:55:03.237 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:03.237 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:03.237 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:03.237 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:03.237 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:03.295 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:03.295 [info]      Found 3 item(s):
+2026-06-13 23:55:03.295 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/plan-agent/Plan.agent.md
+2026-06-13 23:55:03.295 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/ask-agent/Ask.agent.md
+2026-06-13 23:55:03.296 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/explore-agent/Explore.agent.md
+2026-06-13 23:55:03.296 [info] 
+2026-06-13 23:55:03.296 [info]   -- skills --
+2026-06-13 23:55:03.296 [info]      Search paths:
+2026-06-13 23:55:03.296 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:03.296 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:03.296 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:03.296 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:03.297 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:03.297 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:03.298 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:03.298 [info]      Found 10 item(s):
+2026-06-13 23:55:03.298 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:03.299 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:03.299 [info] 
+2026-06-13 23:55:03.299 [info]   -- instructions --
+2026-06-13 23:55:03.300 [info]      Search paths:
+2026-06-13 23:55:03.300 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:03.300 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:03.300 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:03.300 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:03.300 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:03.309 [info] 
+2026-06-13 23:55:03.309 [info]   -- hooks --
+2026-06-13 23:55:03.310 [info]      Search paths:
+2026-06-13 23:55:03.310 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:03.310 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:03.310 [info] 
+2026-06-13 23:55:03.311 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:03.311 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:03.311 [info] 
+2026-06-13 23:55:03.311 [info] 
+2026-06-13 23:55:03.311 [info] === Customizations Snapshot ===
+2026-06-13 23:55:03.311 [info]   Root: /home/sy/dev
+2026-06-13 23:55:03.311 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:03.311 [info] 
+2026-06-13 23:55:03.311 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:03.312 [info]   --------          -----   ----    ---   -----
+2026-06-13 23:55:03.332 [info]   agents                0      0      3       3
+2026-06-13 23:55:03.334 [info]   skills                0      0     10      10
+2026-06-13 23:55:03.335 [info]   instructions          0      0      0       0
+2026-06-13 23:55:03.335 [info]   hooks                 0      0      0       0
+2026-06-13 23:55:03.335 [info] 
+2026-06-13 23:55:03.335 [info]   -- agents --
+2026-06-13 23:55:03.335 [info]      Search paths:
+2026-06-13 23:55:03.335 [info]        [local] /home/sy/dev/.github/agents
+2026-06-13 23:55:03.335 [info]        [local] /home/sy/dev/.claude/agents
+2026-06-13 23:55:03.335 [info]        [local] /home/sy/.copilot/agents
+2026-06-13 23:55:03.335 [info]        [local] /home/sy/.claude/agents
+2026-06-13 23:55:03.336 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:03.379 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:03.379 [info]      Found 3 item(s):
+2026-06-13 23:55:03.379 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/plan-agent/Plan.agent.md
+2026-06-13 23:55:03.379 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/ask-agent/Ask.agent.md
+2026-06-13 23:55:03.379 [info]        [extension] /home/sy/.config/Code - OSS/User/globalStorage/github.copilot-chat/explore-agent/Explore.agent.md
+2026-06-13 23:55:03.380 [info] 
+2026-06-13 23:55:03.380 [info]   -- skills --
+2026-06-13 23:55:03.380 [info]      Search paths:
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/dev/.agents/skills
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/dev/.github/skills
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/dev/.claude/skills
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/.agents/skills
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/.copilot/skills
+2026-06-13 23:55:03.380 [info]        [local] /home/sy/.claude/skills
+2026-06-13 23:55:03.382 [info]      Filter: sources=[local, user, extension, plugin, builtin]
+2026-06-13 23:55:03.382 [info]      Found 10 item(s):
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-06-13 23:55:03.383 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-06-13 23:55:03.384 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-06-13 23:55:03.384 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-06-13 23:55:03.384 [info] 
+2026-06-13 23:55:03.384 [info]   -- instructions --
+2026-06-13 23:55:03.384 [info]      Search paths:
+2026-06-13 23:55:03.384 [info]        [local] /home/sy/dev/.github/instructions
+2026-06-13 23:55:03.384 [info]        [local] /home/sy/dev/.claude/rules
+2026-06-13 23:55:03.384 [info]        [local] /home/sy/.copilot/instructions
+2026-06-13 23:55:03.384 [info]        [local] /home/sy/.claude/rules
+2026-06-13 23:55:03.385 [info]        [user] /home/sy/.config/Code - OSS/User/prompts
+2026-06-13 23:55:03.386 [info] 
+2026-06-13 23:55:03.387 [info]   -- hooks --
+2026-06-13 23:55:03.387 [info]      Search paths:
+2026-06-13 23:55:03.387 [info]        [local] /home/sy/dev/.github/hooks
+2026-06-13 23:55:03.387 [info]        [user] /home/sy/.copilot/hooks
+2026-06-13 23:55:03.388 [info] 
+2026-06-13 23:55:03.388 [info]   -- MCP Servers (1) --
+2026-06-13 23:55:03.388 [info]      GitHub [0] id=github.copilot-chat/GitHub
+2026-06-13 23:55:03.388 [info] 
+2026-06-13 23:55:29.278 [info] 
+2026-06-13 23:55:29.278 [info] === Customizations Snapshot ===
+2026-06-13 23:55:29.278 [info]   Root: /home/sy/dev
+2026-06-13 23:55:29.278 [info]   Sections: agents, skills, instructions, hooks, mcpServers, plugins
+2026-06-13 23:55:29.278 [info] 
+2026-06-13 23:55:29.279 [info]   Section           Local   User    Ext   Total
+2026-06-13 23:55:29.279 [info]   --------          -----   ----    ---   -----

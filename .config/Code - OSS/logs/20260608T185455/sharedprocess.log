@@ -1,0 +1,30 @@
+2026-06-08 18:55:00.467 [info] Getting Manifest... mcu-debug.memory-view
+2026-06-08 18:55:00.468 [info] Getting Manifest... mcu-debug.peripheral-viewer
+2026-06-08 18:55:00.469 [info] Getting Manifest... mcu-debug.rtos-views
+2026-06-08 18:55:00.469 [info] Getting Manifest... ms-vscode.cmake-tools
+2026-06-08 18:55:01.061 [info] Installing extension: mcu-debug.memory-view {"productVersion":{"version":"1.106.1","date":"2025-11-18T19:52:01.708Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-06-08 18:55:01.064 [info] Installing extension: ms-vscode.cmake-tools {"productVersion":{"version":"1.106.1","date":"2025-11-18T19:52:01.708Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-06-08 18:55:01.065 [info] Installing extension: mcu-debug.peripheral-viewer {"productVersion":{"version":"1.106.1","date":"2025-11-18T19:52:01.708Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-06-08 18:55:01.065 [info] Installing extension: mcu-debug.rtos-views {"productVersion":{"version":"1.106.1","date":"2025-11-18T19:52:01.708Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-06-08 18:55:01.172 [info] Getting Manifest... mcu-debug.debug-tracker-vscode
+2026-06-08 18:55:01.206 [info] Getting Manifest... mcu-debug.debug-tracker-vscode
+2026-06-08 18:55:02.405 [info] Extension signature verification result for mcu-debug.peripheral-viewer: Success. Executed: true. Duration: 212ms.
+2026-06-08 18:55:02.410 [info] Extension signature verification result for mcu-debug.rtos-views: Success. Executed: true. Duration: 191ms.
+2026-06-08 18:55:02.440 [info] Extension signature verification result for mcu-debug.memory-view: Success. Executed: true. Duration: 252ms.
+2026-06-08 18:55:02.453 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/mcu-debug.peripheral-viewer-1.6.1-universal: mcu-debug.peripheral-viewer
+2026-06-08 18:55:02.474 [info] Extension signature verification result for ms-vscode.cmake-tools: Success. Executed: true. Duration: 228ms.
+2026-06-08 18:55:02.475 [info] Renamed to /home/sy/.vscode-oss/extensions/mcu-debug.peripheral-viewer-1.6.1-universal
+2026-06-08 18:55:02.476 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/mcu-debug.rtos-views-0.0.15-universal: mcu-debug.rtos-views
+2026-06-08 18:55:02.490 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/mcu-debug.memory-view-0.0.29-universal: mcu-debug.memory-view
+2026-06-08 18:55:02.495 [info] Marked extension as removed mcu-debug.peripheral-viewer-1.6.0-universal
+2026-06-08 18:55:02.498 [info] Extension installed successfully: mcu-debug.peripheral-viewer vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json
+2026-06-08 18:55:02.505 [info] Renamed to /home/sy/.vscode-oss/extensions/mcu-debug.rtos-views-0.0.15-universal
+2026-06-08 18:55:02.517 [info] Renamed to /home/sy/.vscode-oss/extensions/mcu-debug.memory-view-0.0.29-universal
+2026-06-08 18:55:02.533 [info] Marked extension as removed mcu-debug.rtos-views-0.0.12-universal
+2026-06-08 18:55:02.537 [info] Extension installed successfully: mcu-debug.rtos-views vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json
+2026-06-08 18:55:02.554 [info] Marked extension as removed mcu-debug.memory-view-0.0.28-universal
+2026-06-08 18:55:02.557 [info] Extension installed successfully: mcu-debug.memory-view vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json
+2026-06-08 18:55:02.664 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/ms-vscode.cmake-tools-1.23.52-universal: ms-vscode.cmake-tools
+2026-06-08 18:55:02.682 [info] Renamed to /home/sy/.vscode-oss/extensions/ms-vscode.cmake-tools-1.23.52-universal
+2026-06-08 18:55:02.705 [info] Marked extension as removed ms-vscode.cmake-tools-1.21.36-universal
+2026-06-08 18:55:02.709 [info] Extension installed successfully: ms-vscode.cmake-tools vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json

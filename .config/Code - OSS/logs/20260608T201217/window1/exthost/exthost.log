@@ -1,0 +1,43 @@
+2026-06-08 20:12:18.761 [info] Extension host with pid 45301 started
+2026-06-08 20:12:18.761 [info] Skipping acquiring lock for /home/sy/.config/Code - OSS/User/workspaceStorage/811d43c6abb45bbb364ff3834310055f.
+2026-06-08 20:12:18.848 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-08 20:12:18.865 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-08 20:12:18.888 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-06-08 20:12:18.900 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-06-08 20:12:18.932 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-08 20:12:18.973 [info] Eager extensions activated
+2026-06-08 20:12:18.978 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:12:18.980 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:12:18.990 [info] ExtensionService#_doActivateExtension mcu-debug.debug-tracker-vscode, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:12:18.992 [info] ExtensionService#_doActivateExtension mcu-debug.peripheral-viewer, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:12:19.081 [info] ExtensionService#_doActivateExtension mcu-debug.memory-view, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:12:19.110 [info] ExtensionService#_doActivateExtension mcu-debug.rtos-views, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:12:19.121 [info] ExtensionService#_doActivateExtension marus25.cortex-debug, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:13:08.184 [info] ExtensionService#_doActivateExtension ms-vscode.js-debug, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2026-06-08 20:13:08.264 [info] ExtensionService#_doActivateExtension ms-vscode.cmake-tools, startup: false, activationEvent: 'onDebugInitialConfigurations'
+2026-06-08 20:13:12.791 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2026-06-08 20:13:26.435 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-06-08 20:13:57.377 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-06-08 20:13:57.383 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-06-08 20:13:57.430 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-06-08 20:14:54.376 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2026-06-08 20:14:55.206 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-06-08 20:24:10.407 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-06-08 20:36:46.950 [error] Error: e is not iterable
+
+TypeError: e is not iterable
+	at g3e.setItems (/usr/lib/code/extensions/copilot/dist/extension.js:1167:19963)
+	at gp._computeFn (/usr/lib/code/extensions/copilot/dist/extension.js:1167:19702)
+	at gp._recompute (/usr/lib/code/extensions/copilot/dist/extension.js:1167:11921)
+	at gp.get (/usr/lib/code/extensions/copilot/dist/extension.js:1167:11255)
+	at gp.reportChanges (/usr/lib/code/extensions/copilot/dist/extension.js:1167:497)
+	at f3e.endUpdate (/usr/lib/code/extensions/copilot/dist/extension.js:1167:19461)
+	at Xvn (/usr/lib/code/extensions/copilot/dist/extension.js:1167:19179)
+	at gp.recomputeInitiallyAndOnChange (/usr/lib/code/extensions/copilot/dist/extension.js:1167:1092)
+	at kP.init (/usr/lib/code/extensions/copilot/dist/extension.js:3129:1663)
+	at Timeout._onTimeout (/usr/lib/code/extensions/copilot/dist/extension.js:3:12)
+	at listOnTimeout (node:internal/timers:585:17)
+	at process.processTimers (node:internal/timers:521:7)
+2026-06-08 20:38:37.959 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-08 22:53:59.737 [info] Extension host terminating: received terminate message from renderer
+2026-06-08 22:53:59.759 [info] Extension host with pid 45301 exiting with code 0

@@ -1,0 +1,8 @@
+2026-06-08 20:11:05.116 [info] Marked extension as removed mcu-debug.memory-view-0.0.28-universal
+2026-06-08 20:11:05.116 [info] Marked extension as removed mcu-debug.peripheral-viewer-1.6.0-universal
+2026-06-08 20:11:05.116 [info] Marked extension as removed mcu-debug.rtos-views-0.0.12-universal
+2026-06-08 20:11:05.116 [info] Marked extension as removed ms-vscode.cmake-tools-1.21.36-universal
+2026-06-08 20:11:05.214 [info] Deleted marked for removal extension from disk mcu-debug.peripheral-viewer /home/sy/.vscode-oss/extensions/mcu-debug.peripheral-viewer-1.6.0-universal
+2026-06-08 20:11:05.216 [info] Deleted marked for removal extension from disk mcu-debug.memory-view /home/sy/.vscode-oss/extensions/mcu-debug.memory-view-0.0.28-universal
+2026-06-08 20:11:05.216 [info] Deleted marked for removal extension from disk ms-vscode.cmake-tools /home/sy/.vscode-oss/extensions/ms-vscode.cmake-tools-1.21.36-universal
+2026-06-08 20:11:05.217 [info] Deleted marked for removal extension from disk mcu-debug.rtos-views /home/sy/.vscode-oss/extensions/mcu-debug.rtos-views-0.0.12-universal

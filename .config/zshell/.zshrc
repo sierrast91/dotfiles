@@ -18,3 +18,15 @@ zinit light romkatv/powerlevel10k
 
 # To customize prompt, run `p10k configure` or edit ~/.config/zshell/.p10k.zsh.
 [[ ! -f ~/.config/zshell/.p10k.zsh ]] || source ~/.config/zshell/.p10k.zsh
+
+#STM IDE RELATED
+alias stm_ide="~/st/stm32cubeide_1.19.0/stm32cubeide"
+alias stm_mx="~/STM32CubeMX/STM32CubeMX"
+
+export PATH="home/sy/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.100.202509120712/tools/bin:$PATH"
+
+
+
+# --- Default Editor ---
+export EDITOR="nvim"
+export VISUAL="nvim"

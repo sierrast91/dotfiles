@@ -1,0 +1,75 @@
+2026-06-09 01:03:03.235 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-06-09 01:03:03.235 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-06-09 01:03:03.235 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-06-09 01:03:03.235 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-06-09 01:03:03.235 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-06-09 01:03:03.235 [info] BYOK: fetching known models list
+2026-06-09 01:03:03.235 [info] Using the Electron fetcher.
+2026-06-09 01:03:03.235 [info] activationBlocker from 'languageModelAccess' took for 27ms
+2026-06-09 01:03:03.235 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.235 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-06-09 01:03:03.235 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-06-09 01:03:03.235 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-06-09 01:03:03.235 [info] [CopilotCLI] MCP server started. Lock file: /home/sy/.copilot/ide/940cea9b-68dd-4435-89c5-a608386c32d8.lock
+2026-06-09 01:03:03.235 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-F9xtUd/mcp.sock#%2Fmcp
+2026-06-09 01:03:03.263 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:03.277 [info] Logged in as sierrast91
+2026-06-09 01:03:03.535 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-06-09 01:03:03.936 [info] Got Copilot token for sierrast91
+2026-06-09 01:03:03.936 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-09 01:03:03.951 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-06-09 01:03:03.987 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-09 01:03:03.987 [info] copilot token sku: free_limited_copilot
+2026-06-09 01:03:03.987 [info] ConversationFeature: Activating contributions
+2026-06-09 01:03:03.987 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-06-09 01:03:03.999 [info] Registering default platform agent...
+2026-06-09 01:03:04.001 [info] activationBlocker from 'conversationFeature' took for 929ms
+2026-06-09 01:03:04.002 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-06-09 01:03:04.003 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-06-09 01:03:04.004 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.004 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.026 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.027 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.032 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.614 [info] Fetched model metadata in 1531ms 3e607272-6a8d-4f29-95c4-a02a757a2e9c
+2026-06-09 01:03:04.745 [info] Latest entry: ccreq:latest.copilotmd
+2026-06-09 01:03:04.747 [info] ccreq:1d2b9395.copilotmd | markdown
+2026-06-09 01:03:05.024 [info] ConversationFeature: BYOK models available
+2026-06-09 01:03:05.024 [info] copilot token sku: free_limited_copilot
+2026-06-09 01:03:05.337 [warning] [SessionTranscript] No workspace storage available, transcript will not be written
+2026-06-09 01:03:05.871 [info] message 0 returned. finish reason: [stop]
+2026-06-09 01:03:05.874 [info] request done: requestId: [aa4b4e1a-b0be-4d8b-a5c8-8aa6e7254e13] model deployment ID: []
+2026-06-09 01:03:05.875 [info] ccreq:6fd9e907.copilotmd | success | gpt-4o-mini-2024-07-18 | 671ms | [title]
+2026-06-09 01:03:06.353 [info] message 0 returned. finish reason: [stop]
+2026-06-09 01:03:06.357 [info] request done: requestId: [89317688-4012-41f9-8205-e43fbd66798a] model deployment ID: []
+2026-06-09 01:03:06.359 [info] ccreq:ae84d000.copilotmd | success | gpt-4o-mini-2024-07-18 | 1053ms | [progressMessages]
+2026-06-09 01:03:06.629 [info] message 0 returned. finish reason: [stop]
+2026-06-09 01:03:06.634 [info] request done: requestId: [741840d0-d1d1-42ff-a97b-55b3a7c3def9] model deployment ID: []
+2026-06-09 01:03:06.636 [info] ccreq:536ce47b.copilotmd | success | gpt-4o-mini-2024-07-18 | 1328ms | [progressMessages]
+2026-06-09 01:03:21.548 [info] message 0 returned. finish reason: [stop]
+2026-06-09 01:03:21.549 [info] request done: requestId: [883ca41d-79e2-4731-b65e-f19d183a8656] model deployment ID: []
+2026-06-09 01:03:21.550 [info] ccreq:44554a00.copilotmd | success | gpt-4o-mini-2024-07-18 | 907ms | [copilotLanguageModelWrapper]
+2026-06-09 01:03:22.269 [info] ccreq:0ebd4168.copilotmd | success | oswe-vscode-prime | 16888ms | [panel/editAgent]
+2026-06-09 01:03:22.277 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-09 01:05:32.474 [warning] [SessionTranscript] No workspace storage available, transcript will not be written
+2026-06-09 01:05:37.220 [info] ccreq:8a1e5925.copilotmd | success | oswe-vscode-prime | 4731ms | [panel/editAgent]
+2026-06-09 01:05:37.225 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-09 01:06:53.985 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:13:33.761 [info] Fetched model metadata in 829ms 880e4ee1-3be1-480e-8353-fa347b2599fc
+2026-06-09 01:13:33.969 [info] ccreq:65ca3f98.copilotmd | markdown
+2026-06-09 01:13:33.992 [warning] [SessionTranscript] No workspace storage available, transcript will not be written
+2026-06-09 01:13:41.799 [info] message 0 returned. finish reason: [stop]
+2026-06-09 01:13:41.801 [info] request done: requestId: [49ccb00f-5100-49ef-98eb-0a52d139c632] model deployment ID: []
+2026-06-09 01:13:41.802 [info] ccreq:42ffc0bd.copilotmd | success | gpt-4o-mini-2024-07-18 | 806ms | [copilotLanguageModelWrapper]
+2026-06-09 01:13:42.091 [info] ccreq:24aa1d02.copilotmd | success | oswe-vscode-prime | 7904ms | [panel/editAgent]
+2026-06-09 01:13:42.095 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-09 01:14:45.281 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:15:01.641 [warning] [SessionTranscript] No workspace storage available, transcript will not be written
+2026-06-09 01:15:07.702 [info] ccreq:b479a290.copilotmd | success | oswe-vscode-prime | 5876ms | [panel/editAgent]
+2026-06-09 01:15:07.708 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined

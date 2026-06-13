@@ -1,0 +1,17 @@
+file:///home/sy/dev/clang/c_web/lib/tcp_common.h {"mtime":1780940202334,"ctime":1780939614737,"size":221,"etag":"3g71qbces74","orphaned":false,"typeId":""}
+#ifndef TCP_COMMON_H
+#define TCP_COMMON_H
+
+#include <stdarg.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+
+#include <arpa/inet.h>
+#include <sys/socket.h>
+#include <unistd.h>
+
+#define MAX_CLIENT 20
+
+#endif
+!

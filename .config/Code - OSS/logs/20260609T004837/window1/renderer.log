@@ -1,0 +1,4 @@
+2026-06-09 00:48:38.052 [info] Started local extension host with pid 6479.
+2026-06-09 00:48:38.262 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-09 00:48:40.880 [info] [perf] Render performance baseline is 24ms
+2026-06-09 00:48:43.264 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false

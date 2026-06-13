@@ -1,0 +1,37 @@
+[proc] Executing command: /usr/bin/cmake --version
+[proc] Executing command: /usr/bin/cmake -E capabilities
+[kit] Successfully loaded 1 kits from /home/sy/.local/share/CMakeTools/cmake-tools-kits.json
+[presetController] Reading and validating the presets file "/home/sy/dev/sy_stm/blender/CMakePresets.json"
+[presetController] Successfully validated /home/sy/dev/sy_stm/blender/CMakePresets.json against presets schema
+[proc] Executing command: uname -s
+[presetController] Expanding presets file /home/sy/dev/sy_stm/blender/CMakePresets.json
+[presetController] Successfully expanded presets file /home/sy/dev/sy_stm/blender/CMakePresets.json
+[main] Configuring project: blender 
+[proc] Executing command: /usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_TOOLCHAIN_FILE=/home/sy/dev/sy_stm/blender/cmake/gcc-arm-none-eabi.cmake -S /home/sy/dev/sy_stm/blender -B /home/sy/dev/sy_stm/blender/build/Debug -G Ninja
+[cmake] -- The C compiler identification is GNU 13.3.1
+[cmake] -- The CXX compiler identification is GNU 13.3.1
+[cmake] -- Detecting C compiler ABI info
+[cmake] -- Detecting C compiler ABI info - done
+[cmake] -- Check for working C compiler: /home/sy/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/arm-none-eabi-gcc - skipped
+[cmake] -- Detecting C compile features
+[cmake] -- Detecting C compile features - done
+[cmake] -- Detecting CXX compiler ABI info
+[cmake] -- Detecting CXX compiler ABI info - done
+[cmake] -- Check for working CXX compiler: /home/sy/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/arm-none-eabi-g++ - skipped
+[cmake] -- Detecting CXX compile features
+[cmake] -- Detecting CXX compile features - done
+[cmake] Build type: Debug
+[cmake] -- The ASM compiler identification is GNU
+[cmake] -- Found assembler: /home/sy/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/arm-none-eabi-gcc
+[cmake] -- Configuring done (0.2s)
+[cmake] -- Generating done (0.0s)
+[cmake] -- Build files have been written to: /home/sy/dev/sy_stm/blender/build/Debug
+[presetController] Reading and validating the presets file "/home/sy/dev/sy_stm/blender/CMakePresets.json"
+[presetController] Successfully validated /home/sy/dev/sy_stm/blender/CMakePresets.json against presets schema
+[presetController] Expanding presets file /home/sy/dev/sy_stm/blender/CMakePresets.json
+[presetController] Successfully expanded presets file /home/sy/dev/sy_stm/blender/CMakePresets.json
+[driver] Switching to configure preset: Debug
+[driver] Switching to build preset: Debug
+[driver] Switching to test preset: __defaultTestPreset__
+[driver] Switching to package preset: __defaultPackagePreset__
+[driver] Switching to workflow preset: __defaultWorkflowPreset__

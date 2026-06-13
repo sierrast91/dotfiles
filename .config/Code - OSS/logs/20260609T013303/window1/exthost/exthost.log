@@ -1,0 +1,5 @@
+2026-06-09 01:33:05.052 [info] Extension host with pid 2066 started
+2026-06-09 01:33:05.052 [info] Skipping acquiring lock for /home/sy/.config/Code - OSS/User/workspaceStorage/a1031b45d7bf657417a73b5bef61fe70.
+2026-06-09 01:33:05.149 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-09 01:33:05.171 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-09 01:33:05.185 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'

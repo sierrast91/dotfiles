@@ -1,0 +1,6 @@
+2026-06-09 01:14:43.668 [info] Getting Manifest... oswaldodantas.ollama-view
+2026-06-09 01:14:44.088 [info] Installing extension: oswaldodantas.ollama-view {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.122.1","date":"2026-05-29T09:25:37+02:00"}}
+2026-06-09 01:14:45.149 [info] Extension signature verification result for oswaldodantas.ollama-view: Success. Executed: true. Duration: 244ms.
+2026-06-09 01:14:45.202 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal: oswaldodantas.ollama-view
+2026-06-09 01:14:45.211 [info] Renamed to /home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal
+2026-06-09 01:14:45.222 [info] Extension installed successfully: oswaldodantas.ollama-view vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json

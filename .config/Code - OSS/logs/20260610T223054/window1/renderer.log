@@ -1,0 +1,120 @@
+2026-06-10 22:30:55.546 [info] Started local extension host with pid 2724.
+2026-06-10 22:30:55.639 [error] Ignoring cortex-debug.armToolchainPath.linux as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.639 [error] Ignoring cortex-debug.armToolchainPath.osx as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.639 [error] Ignoring cortex-debug.armToolchainPath.windows as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.639 [error] Ignoring cortex-debug.JLinkGDBServerPath.linux as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.640 [error] Ignoring cortex-debug.JLinkGDBServerPath.osx as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.641 [error] Ignoring cortex-debug.JLinkGDBServerPath.windows as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.641 [error] Ignoring cortex-debug.openocdPath.linux as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.641 [error] Ignoring cortex-debug.openocdPath.osx as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.641 [error] Ignoring cortex-debug.openocdPath.windows as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.641 [error] Ignoring cortex-debug.pyocdPath.linux as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.642 [error] Ignoring cortex-debug.pyocdPath.osx as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.642 [error] Ignoring cortex-debug.pyocdPath.windows as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.642 [error] Ignoring cortex-debug.PEGDBServerPath.linux as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.642 [error] Ignoring cortex-debug.PEGDBServerPath.osx as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.643 [error] Ignoring cortex-debug.PEGDBServerPath.windows as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.643 [error] Ignoring cortex-debug.stutilPath.linux as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.643 [error] Ignoring cortex-debug.stutilPath.osx as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.643 [error] Ignoring cortex-debug.stutilPath.windows as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.644 [error] Ignoring cortex-debug.stlinkPath.linux as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.644 [error] Ignoring cortex-debug.stlinkPath.osx as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.644 [error] Ignoring cortex-debug.stlinkPath.windows as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.644 [error] Ignoring cortex-debug.stm32cubeprogrammer.linux as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.644 [error] Ignoring cortex-debug.stm32cubeprogrammer.osx as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.645 [error] Ignoring cortex-debug.stm32cubeprogrammer.windows as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.716 [error] Ignoring cortex-debug.armToolchainPath.linux as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.717 [error] Ignoring cortex-debug.armToolchainPath.osx as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.717 [error] Ignoring cortex-debug.armToolchainPath.windows as cortex-debug.armToolchainPath is null
+2026-06-10 22:30:55.717 [error] Ignoring cortex-debug.JLinkGDBServerPath.linux as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.717 [error] Ignoring cortex-debug.JLinkGDBServerPath.osx as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.717 [error] Ignoring cortex-debug.JLinkGDBServerPath.windows as cortex-debug.JLinkGDBServerPath is null
+2026-06-10 22:30:55.718 [error] Ignoring cortex-debug.openocdPath.linux as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.718 [error] Ignoring cortex-debug.openocdPath.osx as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.718 [error] Ignoring cortex-debug.openocdPath.windows as cortex-debug.openocdPath is null
+2026-06-10 22:30:55.719 [error] Ignoring cortex-debug.pyocdPath.linux as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.719 [error] Ignoring cortex-debug.pyocdPath.osx as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.719 [error] Ignoring cortex-debug.pyocdPath.windows as cortex-debug.pyocdPath is null
+2026-06-10 22:30:55.719 [error] Ignoring cortex-debug.PEGDBServerPath.linux as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.719 [error] Ignoring cortex-debug.PEGDBServerPath.osx as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.720 [error] Ignoring cortex-debug.PEGDBServerPath.windows as cortex-debug.PEGDBServerPath is null
+2026-06-10 22:30:55.720 [error] Ignoring cortex-debug.stutilPath.linux as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.720 [error] Ignoring cortex-debug.stutilPath.osx as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.720 [error] Ignoring cortex-debug.stutilPath.windows as cortex-debug.stutilPath is null
+2026-06-10 22:30:55.720 [error] Ignoring cortex-debug.stlinkPath.linux as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.721 [error] Ignoring cortex-debug.stlinkPath.osx as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.721 [error] Ignoring cortex-debug.stlinkPath.windows as cortex-debug.stlinkPath is null
+2026-06-10 22:30:55.721 [error] Ignoring cortex-debug.stm32cubeprogrammer.linux as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.721 [error] Ignoring cortex-debug.stm32cubeprogrammer.osx as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.721 [error] Ignoring cortex-debug.stm32cubeprogrammer.windows as cortex-debug.stm32cubeprogrammer is null
+2026-06-10 22:30:55.894 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-10 22:30:56.852 [error] [Extension Host] (node:2724) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-06-10 22:30:56.852 [error] [Extension Host] (node:2724) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-06-10 22:30:56.865 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at Module._resolveFilename (node:internal/modules/cjs/loader:1390:15)
+	at n._resolveFilename (node:electron/js2c/utility_init:2:16319)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:651:29133)
+	at defaultResolveImpl (node:internal/modules/cjs/loader:1032:19)
+	at defaultResolve (node:internal/modules/cjs/loader:1067:31)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:654:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:395:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1076:25)
+	at Module._load (node:internal/modules/cjs/loader:1199:37)
+	at c._load (node:electron/js2c/node_init:2:18041)
+	at i._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:805:6589)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:651:28855)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:643:25845)
+	at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+	at Module.require (node:internal/modules/cjs/loader:1470:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:494:36345)
+	at require (node:internal/modules/helpers:147:16)
+	at Object.gos [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:7318:1385)
+	at Qvn (/usr/lib/code/extensions/copilot/dist/extension.js:1166:8324)
+	at hos (/usr/lib/code/extensions/copilot/dist/extension.js:7318:1536)
+	at Ld._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:18592)
+	at Ld._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:18302)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:16276
+	at async _b._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:16021)
+	at async _b._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:15963)
+	at async _b._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:15330)
+2026-06-10 22:30:56.949 [error] Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js: Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+    at finalizeResolution (node:internal/modules/esm/resolve:279:11)
+    at moduleResolve (node:internal/modules/esm/resolve:873:10)
+    at defaultResolve (node:internal/modules/esm/resolve:997:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolve (data:text/javascript;base64,CglleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVzb2x2ZShzcGVjaWZpZXIsIGNvbnRleHQsIG5leHRSZXNvbHZlKSB7CgkJaWYgKHNwZWNpZmllciA9PT0gJ2ZzJykgewoJCQlyZXR1cm4gewoJCQkJZm9ybWF0OiAnYnVpbHRpbicsCgkJCQlzaG9ydENpcmN1aXQ6IHRydWUsCgkJCQl1cmw6ICdub2RlOm9yaWdpbmFsLWZzJwoJCQl9OwoJCX0KCgkJLy8gRGVmZXIgdG8gdGhlIG5leHQgaG9vayBpbiB0aGUgY2hhaW4sIHdoaWNoIHdvdWxkIGJlIHRoZQoJCS8vIE5vZGUuanMgZGVmYXVsdCByZXNvbHZlIGlmIHRoaXMgaXMgdGhlIGxhc3QgdXNlci1zcGVjaWZpZWQgbG9hZGVyLgoJCXJldHVybiBuZXh0UmVzb2x2ZShzcGVjaWZpZXIsIGNvbnRleHQpOwoJfQ==:13:10)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+    at MessagePort.handleMessage (node:internal/modules/esm/worker:199:24)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:843:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+2026-06-10 22:30:57.898 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:57.899 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:57.905 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:57.905 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:58.212 [info] [perf] Render performance baseline is 31ms
+2026-06-10 22:30:58.509 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:58.509 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:30:58.754 [info] Auto updating outdated extensions. mcu-debug.rtos-views
+2026-06-10 22:31:00.894 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-10 22:31:14.898 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:31:14.899 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:31:19.124 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:31:19.124 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:08.534 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:08.534 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:11.275 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:11.276 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:12.242 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:12.242 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:15.927 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:15.928 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:31.978 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-10 22:32:31.978 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js

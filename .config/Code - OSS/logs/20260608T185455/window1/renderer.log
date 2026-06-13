@@ -1,0 +1,184 @@
+2026-06-08 18:54:56.515 [info] Started local extension host with pid 1640.
+2026-06-08 18:54:56.659 [error] Ignoring cortex-debug.armToolchainPath.linux as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.armToolchainPath.osx as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.armToolchainPath.windows as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.JLinkGDBServerPath.linux as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.JLinkGDBServerPath.osx as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.JLinkGDBServerPath.windows as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.openocdPath.linux as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.openocdPath.osx as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.openocdPath.windows as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.pyocdPath.linux as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.pyocdPath.osx as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.pyocdPath.windows as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.PEGDBServerPath.linux as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.660 [error] Ignoring cortex-debug.PEGDBServerPath.osx as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.PEGDBServerPath.windows as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stutilPath.linux as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stutilPath.osx as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stutilPath.windows as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stlinkPath.linux as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stlinkPath.osx as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stlinkPath.windows as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stm32cubeprogrammer.linux as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stm32cubeprogrammer.osx as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:56.661 [error] Ignoring cortex-debug.stm32cubeprogrammer.windows as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:56.705 [error] Ignoring cortex-debug.armToolchainPath.linux as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.705 [error] Ignoring cortex-debug.armToolchainPath.osx as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.705 [error] Ignoring cortex-debug.armToolchainPath.windows as cortex-debug.armToolchainPath is null
+2026-06-08 18:54:56.705 [error] Ignoring cortex-debug.JLinkGDBServerPath.linux as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.JLinkGDBServerPath.osx as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.JLinkGDBServerPath.windows as cortex-debug.JLinkGDBServerPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.openocdPath.linux as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.openocdPath.osx as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.openocdPath.windows as cortex-debug.openocdPath is null
+2026-06-08 18:54:56.706 [error] Ignoring cortex-debug.pyocdPath.linux as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.707 [error] Ignoring cortex-debug.pyocdPath.osx as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.707 [error] Ignoring cortex-debug.pyocdPath.windows as cortex-debug.pyocdPath is null
+2026-06-08 18:54:56.707 [error] Ignoring cortex-debug.PEGDBServerPath.linux as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.707 [error] Ignoring cortex-debug.PEGDBServerPath.osx as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.707 [error] Ignoring cortex-debug.PEGDBServerPath.windows as cortex-debug.PEGDBServerPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stutilPath.linux as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stutilPath.osx as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stutilPath.windows as cortex-debug.stutilPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stlinkPath.linux as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stlinkPath.osx as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stlinkPath.windows as cortex-debug.stlinkPath is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stm32cubeprogrammer.linux as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stm32cubeprogrammer.osx as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:56.708 [error] Ignoring cortex-debug.stm32cubeprogrammer.windows as cortex-debug.stm32cubeprogrammer is null
+2026-06-08 18:54:59.033 [info] [perf] Render performance baseline is 15ms
+2026-06-08 18:54:59.461 [info] Auto updating outdated extensions. mcu-debug.memory-view, mcu-debug.peripheral-viewer, mcu-debug.rtos-views, ms-vscode.cmake-tools
+2026-06-08 18:54:59.648 [error] [Extension Host] (node:1640) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-06-08 18:56:12.755 [error] EntryNotFound (FileSystemError): 
+	at Object.readFile (/usr/lib/code/extensions/git/dist/main.js:2:212031)
+2026-06-08 18:56:13.778 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:56:14.918 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:56:38.272 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:56:43.407 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:56:56.892 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:57:18.454 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:59:31.108 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:59:33.174 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 18:59:34.403 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 19:20:33.575 [error] [chat setup] signIn: error Error: No auth flow succeeded.
+2026-06-08 19:21:49.259 [error] [chat setup] install: error undefined
+2026-06-08 19:21:57.190 [error] [chat setup] install: error undefined
+2026-06-08 19:22:07.629 [error] [chat setup] install: error undefined
+2026-06-08 19:22:13.217 [error] [chat setup] install: error NotFound: The extension 'GitHub.copilot-chat' cannot be installed because it was not found.
+2026-06-08 19:22:13.218 [error] Cannot read properties of undefined (reading 'selectedStep'): TypeError: Cannot read properties of undefined (reading 'selectedStep')
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3604:32032)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+    at Rle.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1361:26087)
+    at xb.C (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at xb.D (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at xb.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:29:3775)
+2026-06-08 19:22:52.382 [error] [chat setup] install: error undefined
+2026-06-08 19:22:58.015 [error] [chat setup] install: error undefined
+2026-06-08 19:22:59.961 [error] [chat setup] install: error undefined
+2026-06-08 19:25:55.105 [error] [chat setup] install: error NotFound: The extension 'GitHub.copilot-chat' cannot be installed because it was not found.
+2026-06-08 19:31:48.037 [error] [chat setup] install: error undefined
+2026-06-08 19:33:42.279 [error] [chat setup] install: error undefined
+2026-06-08 19:33:43.398 [error] [chat setup] install: error NotFound: The extension 'GitHub.copilot-chat' cannot be installed because it was not found.
+2026-06-08 19:34:34.622 [error] [chat setup] install: error undefined
+2026-06-08 19:34:35.564 [error] [chat setup] install: error undefined
+2026-06-08 19:34:36.585 [error] [chat setup] install: error undefined
+2026-06-08 19:34:37.931 [error] [chat setup] install: error undefined
+2026-06-08 19:34:43.693 [error] [chat setup] install: error undefined
+2026-06-08 19:34:44.468 [error] [chat setup] install: error undefined
+2026-06-08 19:34:50.236 [error] [chat setup] install: error NotFound: The extension 'GitHub.copilot-chat' cannot be installed because it was not found.

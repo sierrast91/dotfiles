@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32F4 SWO",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/your.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "stlink",
+            "device": "STM32F429ZI", 
+            "interface": "swd",
+            "runToMain": true,
+            "svdFile": "${workspaceFolder}/STM32F429.svd",
+            "swoConfig": {
+                "enabled": true,
+                "cpuFrequency": 168000000,
+                "swoFrequency": 2000000,
+                "source": "probe",
+                "decoders": [
+                    { "port": 0, "type": "console" }
+                ]
+            }
+        }
+    ]
+}

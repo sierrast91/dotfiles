@@ -1,0 +1,45 @@
+2026-06-10 22:30:57.152 [info] [main] Log level: Info
+2026-06-10 22:30:57.152 [info] [main] Validating found git in: "git"
+2026-06-10 22:30:57.152 [info] [main] Using git "2.54.0" from "git"
+2026-06-10 22:30:57.152 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-10 22:30:57.152 [info] > git rev-parse --show-toplevel [8ms]
+2026-06-10 22:30:57.189 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [40ms]
+2026-06-10 22:30:57.236 [info] [Model][openRepository] Opened repository (path): /home/sy/dev/clang/c_lung
+2026-06-10 22:30:57.236 [info] [Model][openRepository] Opened repository (real path): /home/sy/dev/clang/c_lung
+2026-06-10 22:30:57.236 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-10 22:30:57.256 [info] > git config --get --local core.virtualfilesystem [15ms]
+2026-06-10 22:30:57.256 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-10 22:30:57.265 [info] > git rev-parse --show-toplevel [9ms]
+2026-06-10 22:30:57.265 [info] > git config --get commit.template [13ms]
+2026-06-10 22:30:57.272 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-10 22:30:57.272 [info] > git rev-parse --show-toplevel [4ms]
+2026-06-10 22:30:57.275 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-06-10 22:30:57.283 [info] > git rev-parse --show-toplevel [8ms]
+2026-06-10 22:30:57.287 [info] > git status -z -uall [9ms]
+2026-06-10 22:30:57.287 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-06-10 22:30:57.308 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2026-06-10 22:30:57.311 [info] > git rev-parse --show-toplevel [25ms]
+2026-06-10 22:30:57.315 [info] > git config --get --local branch.main.vscode-merge-base [4ms]
+2026-06-10 22:30:57.315 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-10 22:30:57.318 [info] > git config --get commit.template [11ms]
+2026-06-10 22:30:57.319 [info] > git rev-parse --show-toplevel [5ms]
+2026-06-10 22:30:57.319 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-10 22:30:57.325 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-06-10 22:30:57.330 [info] > git reflog main --grep-reflog=branch: Created from *. [12ms]
+2026-06-10 22:30:57.332 [info] > git status -z -uall [5ms]
+2026-06-10 22:30:57.332 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-06-10 22:30:57.344 [info] > git rev-parse --show-toplevel [20ms]
+2026-06-10 22:30:57.344 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-10 22:30:57.777 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-10 22:30:57.897 [info] > git config --get commit.template [10ms]
+2026-06-10 22:30:57.904 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-10 22:30:57.906 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-06-10 22:30:57.911 [info] > git status -z -uall [2ms]
+2026-06-10 22:30:57.912 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-06-10 22:31:23.610 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-10 22:31:24.520 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-10 22:31:25.906 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-10 22:31:26.647 [info] > git check-ignore -v -z --stdin [1ms]
+2026-06-10 22:31:26.655 [info] > git show --textconv :ventilator/ventilator.c [3ms]
+2026-06-10 22:31:26.656 [info] > git ls-files --stage -- ventilator/ventilator.c [1ms]
+2026-06-10 22:31:26.659 [info] > git cat-file -s 1cc1f90b1df5df10cb9d99f22a0226667d60019b [1ms]

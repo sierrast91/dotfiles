@@ -1,0 +1,4 @@
+[Error - 11:55:58 PM] (node:11900) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///usr/lib/code/extensions/markdown-language-features/dist/serverWorkerMain.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /usr/lib/code/extensions/markdown-language-features/package.json.
+(Use `electron --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,29 @@
+2026-06-11 23:04:30.303 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-06-11 23:04:30.308 [info] [getSessions] [all] starting
+2026-06-11 23:04:30.308 [info] [getSessions] [all] returned 0 session(s)
+2026-06-11 23:04:30.308 [info] [getSessions] [all] starting
+2026-06-11 23:04:30.308 [info] [getSessions] [all] returned 0 session(s)
+2026-06-11 23:04:30.308 [info] [getSessions] [all] starting
+2026-06-11 23:04:30.308 [info] [getSessions] [all] returned 0 session(s)
+2026-06-11 23:04:30.309 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-11 23:04:30.309 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-06-11 23:04:30.312 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-11 23:04:31.019 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-11 23:04:31.019 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-11 23:04:31.317 [info] [getSessions] [all] starting
+2026-06-11 23:04:31.317 [info] [getSessions] [all] returned 0 session(s)
+2026-06-11 23:25:33.481 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-11 23:25:33.481 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-11 23:53:55.225 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-11 23:53:55.225 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 00:22:35.764 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-12 00:22:35.764 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 00:45:27.933 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-12 00:45:27.933 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 01:07:23.997 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-12 01:07:23.997 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 01:31:43.727 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-12 01:31:43.727 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 01:54:22.890 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-12 01:54:22.890 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-12 02:05:32.618 [info] Microsoft Authentication is deactivating...

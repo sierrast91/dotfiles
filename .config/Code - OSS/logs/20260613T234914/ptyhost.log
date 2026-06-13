@@ -1,0 +1,1 @@
+2026-06-13 23:55:02.367 [error] Failed to set sticky bit on /tmp/sy-code-oss-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/sy-code-oss-zsh'

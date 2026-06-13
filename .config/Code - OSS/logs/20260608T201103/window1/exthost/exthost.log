@@ -1,0 +1,23 @@
+2026-06-08 20:11:05.266 [info] Extension host with pid 44745 started
+2026-06-08 20:11:05.266 [info] Skipping acquiring lock for /home/sy/.config/Code - OSS/User/workspaceStorage/a1031b45d7bf657417a73b5bef61fe70.
+2026-06-08 20:11:05.320 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-08 20:11:05.338 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-08 20:11:05.375 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-06-08 20:11:05.413 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-06-08 20:11:05.447 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-08 20:11:05.530 [info] ExtensionService#_doActivateExtension ms-vscode.cmake-tools, startup: true, activationEvent: 'workspaceContains:*/CMakeLists.txt,*/*/CMakeLists.txt,*/*/*/CMakeLists.txt'
+2026-06-08 20:11:05.726 [warning] [Decorations] CAPPING events from decorations provider vscode.git 718
+2026-06-08 20:11:05.758 [warning] [Decorations] CAPPING events from decorations provider vscode.git 719
+2026-06-08 20:11:05.896 [info] Eager extensions activated
+2026-06-08 20:11:05.903 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:11:05.904 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:11:05.916 [info] ExtensionService#_doActivateExtension mcu-debug.debug-tracker-vscode, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:11:05.918 [info] ExtensionService#_doActivateExtension mcu-debug.peripheral-viewer, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:11:05.936 [info] ExtensionService#_doActivateExtension mcu-debug.memory-view, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:11:05.963 [info] ExtensionService#_doActivateExtension mcu-debug.rtos-views, startup: false, activationEvent: 'onStartupFinished', root cause: marus25.cortex-debug
+2026-06-08 20:11:05.973 [info] ExtensionService#_doActivateExtension marus25.cortex-debug, startup: false, activationEvent: 'onStartupFinished'
+2026-06-08 20:11:09.154 [warning] [Decorations] CAPPING events from decorations provider vscode.git 723
+2026-06-08 20:11:14.212 [warning] [Decorations] CAPPING events from decorations provider vscode.git 723
+2026-06-08 20:11:29.526 [warning] [Decorations] CAPPING events from decorations provider vscode.git 725
+2026-06-08 20:11:33.671 [info] Extension host terminating: received terminate message from renderer
+2026-06-08 20:11:33.684 [info] Extension host with pid 44745 exiting with code 0

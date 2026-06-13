@@ -1,0 +1,33 @@
+{
+  // "layer" : "top", // wayber top layer
+  // "position" : "bottom", // waybar position (top|bottom|left|right)
+
+  "height":30, // waybar heigth (to be removed for auto height)
+  "spacing":4, // gaps between modules (4px)
+
+
+  // Choose order of the modules
+
+  // load modules if any
+  "include": [
+    "~/.config/waybar/modules.json"
+  ],
+  "modules-left":[
+    "hyperland/window"
+  ],
+  "modules-center":[
+    "hyperland/workspaces"
+  ],
+  "modules-right":[
+    "mpd",
+    "pulseaudio",
+    "network",
+    "cpu",
+    "memmory",
+    "keyboard-state",
+    "battery",
+    "clock",
+    "tray",
+  ]
+}
+

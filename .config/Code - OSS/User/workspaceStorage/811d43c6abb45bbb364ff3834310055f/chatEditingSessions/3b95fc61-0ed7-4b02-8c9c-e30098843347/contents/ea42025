@@ -1,0 +1,29 @@
+#include <stdarg.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+
+#include <arpa/inet.h>
+#include <sys/socket.h>
+#include <unistd.h>
+
+#define FD_ERR 0x14531453
+
+#define MAX_CLIENT 20
+
+typedef enum {
+  TCP_ERR_NONE,
+  TCP_ERR_CLIENT_SLOT,
+  TCP_ERR_SOCKET,
+  TCP_ERR_CONNECT,
+  TCP_ERR_ADDR
+} tcp_err_t;
+
+typedef struct {
+  const char *addr;
+  uint16_t port;
+  int fd;
+} tcp_client_t;
+
+tcp_err_t tcp_connect(int *client_id, const char *addr, uint16_t port);
+void tcp_send(int fd, const char *fmt, ...);

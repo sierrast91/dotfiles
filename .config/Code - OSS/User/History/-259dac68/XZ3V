@@ -1,0 +1,24 @@
+first commit
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   Makefile
+#	new file:   build/test_client
+#	new file:   build/test_client_lib
+#	new file:   build/test_server
+#	new file:   build/test_server_lib
+#	new file:   lib/tcp_client.c
+#	new file:   lib/tcp_client.h
+#	new file:   lib/tcp_common.h
+#	new file:   lib/tcp_server.c
+#	new file:   lib/tcp_server.h
+#	new file:   test/test_client.c
+#	new file:   test/test_client_lib.c
+#	new file:   test/test_server.c
+#	new file:   test/test_server_lib.c
+#

@@ -1,0 +1,103 @@
+2026-06-09 00:52:19.183 [info] Started local extension host with pid 6832.
+2026-06-09 00:52:19.327 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-09 00:52:21.935 [info] [perf] Render performance baseline is 26ms
+2026-06-09 00:52:24.328 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-09 01:02:41.186 [error] command 'workbench.action.chat.openPlan' not found: Error: command 'workbench.action.chat.openPlan' not found
+    at Sot._tryExecuteCommand (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1813:4832)
+    at Sot.executeCommand (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1813:4732)
+    at async knt.open (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1879:383)
+    at async gNe.open (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1879:1936)
+    at async zT (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:854:206337)
+    at async wVe._handleTipAction (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2972:28275)
+2026-06-09 01:03:02.150 [error] Ignoring cortex-debug.armToolchainPath.linux as cortex-debug.armToolchainPath is null
+2026-06-09 01:03:02.150 [error] Ignoring cortex-debug.armToolchainPath.osx as cortex-debug.armToolchainPath is null
+2026-06-09 01:03:02.150 [error] Ignoring cortex-debug.armToolchainPath.windows as cortex-debug.armToolchainPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.JLinkGDBServerPath.linux as cortex-debug.JLinkGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.JLinkGDBServerPath.osx as cortex-debug.JLinkGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.JLinkGDBServerPath.windows as cortex-debug.JLinkGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.openocdPath.linux as cortex-debug.openocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.openocdPath.osx as cortex-debug.openocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.openocdPath.windows as cortex-debug.openocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.pyocdPath.linux as cortex-debug.pyocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.pyocdPath.osx as cortex-debug.pyocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.pyocdPath.windows as cortex-debug.pyocdPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.PEGDBServerPath.linux as cortex-debug.PEGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.PEGDBServerPath.osx as cortex-debug.PEGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.PEGDBServerPath.windows as cortex-debug.PEGDBServerPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.stutilPath.linux as cortex-debug.stutilPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.stutilPath.osx as cortex-debug.stutilPath is null
+2026-06-09 01:03:02.151 [error] Ignoring cortex-debug.stutilPath.windows as cortex-debug.stutilPath is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stlinkPath.linux as cortex-debug.stlinkPath is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stlinkPath.osx as cortex-debug.stlinkPath is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stlinkPath.windows as cortex-debug.stlinkPath is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stm32cubeprogrammer.linux as cortex-debug.stm32cubeprogrammer is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stm32cubeprogrammer.osx as cortex-debug.stm32cubeprogrammer is null
+2026-06-09 01:03:02.152 [error] Ignoring cortex-debug.stm32cubeprogrammer.windows as cortex-debug.stm32cubeprogrammer is null
+2026-06-09 01:03:03.018 [error] [Extension Host] (node:6832) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-06-09 01:03:03.019 [error] [Extension Host] (node:6832) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2026-06-09 01:03:03.053 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at Module._resolveFilename (node:internal/modules/cjs/loader:1390:15)
+	at n._resolveFilename (node:electron/js2c/utility_init:2:16319)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:651:29133)
+	at defaultResolveImpl (node:internal/modules/cjs/loader:1032:19)
+	at defaultResolve (node:internal/modules/cjs/loader:1067:31)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:654:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:395:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1076:25)
+	at Module._load (node:internal/modules/cjs/loader:1199:37)
+	at c._load (node:electron/js2c/node_init:2:18041)
+	at i._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:805:6589)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:651:28855)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:643:25845)
+	at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+	at Module.require (node:internal/modules/cjs/loader:1470:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:494:36345)
+	at require (node:internal/modules/helpers:147:16)
+	at Object.gos [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:7318:1385)
+	at Qvn (/usr/lib/code/extensions/copilot/dist/extension.js:1166:8324)
+	at hos (/usr/lib/code/extensions/copilot/dist/extension.js:7318:1536)
+	at Ld._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:18592)
+	at Ld._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:18302)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:506:16276
+	at async _b._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:16021)
+	at async _b._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:15963)
+	at async _b._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:502:15330)
+2026-06-09 01:03:03.123 [error] Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js: Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+    at finalizeResolution (node:internal/modules/esm/resolve:279:11)
+    at moduleResolve (node:internal/modules/esm/resolve:873:10)
+    at defaultResolve (node:internal/modules/esm/resolve:997:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at resolve (data:text/javascript;base64,CglleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVzb2x2ZShzcGVjaWZpZXIsIGNvbnRleHQsIG5leHRSZXNvbHZlKSB7CgkJaWYgKHNwZWNpZmllciA9PT0gJ2ZzJykgewoJCQlyZXR1cm4gewoJCQkJZm9ybWF0OiAnYnVpbHRpbicsCgkJCQlzaG9ydENpcmN1aXQ6IHRydWUsCgkJCQl1cmw6ICdub2RlOm9yaWdpbmFsLWZzJwoJCQl9OwoJCX0KCgkJLy8gRGVmZXIgdG8gdGhlIG5leHQgaG9vayBpbiB0aGUgY2hhaW4sIHdoaWNoIHdvdWxkIGJlIHRoZQoJCS8vIE5vZGUuanMgZGVmYXVsdCByZXNvbHZlIGlmIHRoaXMgaXMgdGhlIGxhc3QgdXNlci1zcGVjaWZpZWQgbG9hZGVyLgoJCXJldHVybiBuZXh0UmVzb2x2ZShzcGVjaWZpZXIsIGNvbnRleHQpOwoJfQ==:13:10)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+    at MessagePort.handleMessage (node:internal/modules/esm/worker:199:24)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:843:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+2026-06-09 01:03:04.032 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.032 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.035 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:03:04.035 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:06:53.989 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:06:53.989 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-09 01:07:29.894 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.122/commands/latest.txt
+2026-06-09 01:07:29.895 [error] [Extension Host] Response status: 404, status text: 
+2026-06-09 01:07:30.201 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.122/commands/core.json
+2026-06-09 01:07:30.203 [error] [Extension Host] Response status: 404, status text: 
+2026-06-09 01:07:31.061 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.agentHost.ahpJsonlLoggingEnabled, chat.agentHost.clientTools, chat.agentHost.customTerminalTool.enabled, chat.agentHost.enabled, chat.agentHost.ipcLoggingEnabled, chat.agentHost.otel.captureContent, chat.agentHost.otel.dbSpanExporter.enabled, chat.agentHost.otel.enabled, chat.agentHost.otel.exporterType, chat.agentHost.otel.otlpEndpoint, chat.agentHost.otel.outfile, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.autopilot.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizations.harnessSelector.enabled, chat.customizations.structuredPreview.enabled, chat.editing.revealNextChangeOnResolve, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.generalPurposeAgent.enabled, chat.growthNotification.enabled, chat.newSession.defaultMode, chat.permissions.default, chat.persistentProgress.enabled, chat.planReview.inlineEditor.enabled, chat.pluginLocations, chat.plugins.enabled, chat.plugins.marketplaces, chat.progressBorder.enabled, chat.sessionSync.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.titleBar.signIn.enabled, chat.tools.riskAssessment.model, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-06-09 01:09:52.886 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.agentHost.ahpJsonlLoggingEnabled, chat.agentHost.clientTools, chat.agentHost.customTerminalTool.enabled, chat.agentHost.enabled, chat.agentHost.ipcLoggingEnabled, chat.agentHost.otel.captureContent, chat.agentHost.otel.dbSpanExporter.enabled, chat.agentHost.otel.enabled, chat.agentHost.otel.exporterType, chat.agentHost.otel.otlpEndpoint, chat.agentHost.otel.outfile, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.autopilot.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizations.harnessSelector.enabled, chat.customizations.structuredPreview.enabled, chat.editing.revealNextChangeOnResolve, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.generalPurposeAgent.enabled, chat.growthNotification.enabled, chat.newSession.defaultMode, chat.permissions.default, chat.persistentProgress.enabled, chat.planReview.inlineEditor.enabled, chat.pluginLocations, chat.plugins.enabled, chat.plugins.marketplaces, chat.progressBorder.enabled, chat.sessionSync.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.titleBar.signIn.enabled, chat.tools.riskAssessment.model, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-06-09 01:15:42.631 [error] Webview.loadLocalResource - Error using fileReader. requestUri=file:///home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/media/logo.svg, resourceToLoad=file:///home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/media/logo.svg
+2026-06-09 01:16:17.300 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.agentHost.ahpJsonlLoggingEnabled, chat.agentHost.clientTools, chat.agentHost.customTerminalTool.enabled, chat.agentHost.enabled, chat.agentHost.ipcLoggingEnabled, chat.agentHost.otel.captureContent, chat.agentHost.otel.dbSpanExporter.enabled, chat.agentHost.otel.enabled, chat.agentHost.otel.exporterType, chat.agentHost.otel.otlpEndpoint, chat.agentHost.otel.outfile, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.autopilot.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizations.harnessSelector.enabled, chat.customizations.structuredPreview.enabled, chat.editing.revealNextChangeOnResolve, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.generalPurposeAgent.enabled, chat.growthNotification.enabled, chat.newSession.defaultMode, chat.permissions.default, chat.persistentProgress.enabled, chat.planReview.inlineEditor.enabled, chat.pluginLocations, chat.plugins.enabled, chat.plugins.marketplaces, chat.progressBorder.enabled, chat.sessionSync.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.titleBar.signIn.enabled, chat.tools.riskAssessment.model, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-06-09 01:16:19.261 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.122/settings/latest.txt
+2026-06-09 01:16:19.264 [error] [Extension Host] Response status: 404, status text: 
+2026-06-09 01:16:19.567 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.122/settings/core.json
+2026-06-09 01:16:19.568 [error] [Extension Host] Response status: 404, status text: 
+2026-06-09 01:16:29.391 [warning] Attempted to report in-progress status for unknown chat session type 'copilot-cloud-agent'
+2026-06-09 01:16:29.391 [warning] Attempted to report in-progress status for unknown chat session type 'copilotcli'
+2026-06-09 01:16:29.391 [warning] Attempted to report in-progress status for unknown chat session type 'claude-code'

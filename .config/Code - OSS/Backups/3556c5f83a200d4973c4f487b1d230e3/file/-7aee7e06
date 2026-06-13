@@ -1,0 +1,9 @@
+file:///home/sy/.continue/config.yaml {"mtime":1781385210918,"ctime":1781383799555,"size":186,"etag":"3g7nhgkkg60","orphaned":false,"typeId":""}
+name: Local Config
+version: 1.0.0
+schema: v1
+models:
+  - name: gemma
+    provider: ollama
+    model: gemma4:latest
+    apiBase:

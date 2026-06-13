@@ -1,0 +1,278 @@
+2026-06-08 20:14:55.236 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-06-08 20:14:55.236 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-06-08 20:14:55.236 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-06-08 20:14:55.236 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-06-08 20:14:55.236 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-06-08 20:14:55.236 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-06-08 20:14:55.236 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-06-08 20:14:55.236 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-06-08 20:14:55.236 [info] BYOK: fetching known models list
+2026-06-08 20:14:55.236 [info] Using the Electron fetcher.
+2026-06-08 20:14:55.236 [info] activationBlocker from 'languageModelAccess' took for 23ms
+2026-06-08 20:14:55.236 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:55.236 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:55.236 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:55.236 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:55.236 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:55.236 [info] [CopilotCLI] MCP server started. Lock file: /home/sy/.copilot/ide/78cf012e-b5b9-42e8-890c-f86ab0380dad.lock
+2026-06-08 20:14:55.236 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-BICPNp/mcp.sock#%2Fmcp
+2026-06-08 20:14:55.258 [info] Logged in as sierrast91
+2026-06-08 20:14:55.591 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-06-08 20:14:55.991 [info] Got Copilot token for sierrast91
+2026-06-08 20:14:55.991 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-08 20:14:56.007 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-06-08 20:14:56.040 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-08 20:14:56.040 [info] copilot token sku: free_limited_copilot
+2026-06-08 20:14:56.040 [info] ConversationFeature: Activating contributions
+2026-06-08 20:14:56.040 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-06-08 20:14:56.051 [info] Registering default platform agent...
+2026-06-08 20:14:56.053 [info] activationBlocker from 'conversationFeature' took for 934ms
+2026-06-08 20:14:56.060 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-06-08 20:14:56.061 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-06-08 20:14:56.062 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:56.062 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:56.065 [error] Failed to create database. Falling back to in-memory db: Error: unable to open database file
+2026-06-08 20:14:56.077 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:56.088 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:56.408 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:14:56.671 [info] Fetched model metadata in 1543ms 84139309-ada7-4d83-bf5e-f58b11a4ad77
+2026-06-08 20:14:56.802 [info] Latest entry: ccreq:latest.copilotmd
+2026-06-08 20:14:56.803 [info] ccreq:040af163.copilotmd | markdown
+2026-06-08 20:14:57.077 [info] ConversationFeature: BYOK models available
+2026-06-08 20:14:57.077 [info] copilot token sku: free_limited_copilot
+2026-06-08 20:14:57.820 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:14:57.821 [info] request done: requestId: [beed7639-ffd4-4034-a969-85089c2bd5e7] model deployment ID: []
+2026-06-08 20:14:57.822 [info] ccreq:4989fc35.copilotmd | success | gpt-4o-mini-2024-07-18 | 733ms | [title]
+2026-06-08 20:14:58.349 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:14:58.353 [info] request done: requestId: [e55a6fc3-489d-46cb-b8e8-e1d85b2b5e6c] model deployment ID: []
+2026-06-08 20:14:58.354 [info] ccreq:8853c1da.copilotmd | success | gpt-4o-mini-2024-07-18 | 993ms | [progressMessages]
+2026-06-08 20:14:58.422 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:14:58.425 [info] request done: requestId: [2474b4b1-ad3c-4d9b-b3d0-77713ca9288b] model deployment ID: []
+2026-06-08 20:14:58.425 [info] ccreq:e2757e05.copilotmd | success | gpt-4o-mini-2024-07-18 | 1067ms | [progressMessages]
+2026-06-08 20:15:00.606 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:00.610 [info] ccreq:ef8113ef.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3162ms | [panel/editAgent]
+2026-06-08 20:15:03.474 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:03.475 [info] request done: requestId: [0fa51bb1-e0af-4ff8-b2c8-0486d653f405] model deployment ID: []
+2026-06-08 20:15:03.476 [info] ccreq:ed5544ff.copilotmd | success | gpt-4o-mini-2024-07-18 | 803ms | [copilotLanguageModelWrapper]
+2026-06-08 20:15:03.972 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:03.975 [info] ccreq:3da93cf6.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3271ms | [panel/editAgent]
+2026-06-08 20:15:03.983 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:15:36.548 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:36.554 [info] ccreq:828df1c8.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3998ms | [panel/editAgent]
+2026-06-08 20:15:36.583 [error] Error from tool read_file with args {"filePath": "/home/sy/dev/clang/c_web/lib/tcp_server.h", "startLine": 1, "endLine": 50}: cannot open file:///home/sy/dev/clang/c_web/lib/tcp_server.h. Detail: Unable to read file '/home/sy/dev/clang/c_web/lib/tcp_server.h' (Error: Unable to resolve nonexistent file '/home/sy/dev/clang/c_web/lib/tcp_server.h'): CodeExpectedError: cannot open file:///home/sy/dev/clang/c_web/lib/tcp_server.h. Detail: Unable to read file '/home/sy/dev/clang/c_web/lib/tcp_server.h' (Error: Unable to resolve nonexistent file '/home/sy/dev/clang/c_web/lib/tcp_server.h')
+    at lRe.$tryOpenDocument (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1007:10890)
+2026-06-08 20:15:38.587 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:38.589 [info] ccreq:9ea7cbd6.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 1975ms | [panel/editAgent]
+2026-06-08 20:15:42.477 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:42.481 [info] ccreq:1f1bbd15.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3856ms | [panel/editAgent]
+2026-06-08 20:15:42.591 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:15:44.015 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:15:44.016 [info] request done: requestId: [fbb1d389-cf46-4445-8a7f-2c981d2e4714] model deployment ID: []
+2026-06-08 20:15:44.016 [info] ccreq:bd121e9d.copilotmd | success | gpt-4o-mini-2024-07-18 | 2939ms | [copilotLanguageModelWrapper]
+2026-06-08 20:16:28.973 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:16:28.980 [info] ccreq:84df0f77.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3226ms | [panel/editAgent]
+2026-06-08 20:16:38.392 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:16:38.396 [info] ccreq:6f6792fc.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 9357ms | [panel/editAgent]
+2026-06-08 20:16:42.838 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:16:42.845 [info] ccreq:c13b850c.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 4332ms | [panel/editAgent]
+2026-06-08 20:16:42.852 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:16:43.514 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:16:43.518 [info] request done: requestId: [844912e6-9092-436b-bbd3-b18b2df73f0f] model deployment ID: []
+2026-06-08 20:16:43.520 [info] ccreq:90340b1f.copilotmd | success | gpt-4o-mini-2024-07-18 | 895ms | [copilotLanguageModelWrapper]
+2026-06-08 20:19:25.623 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:19:25.623 [info] request done: requestId: [6c4a26d8-b552-4e0e-8d10-0d049cec483a] model deployment ID: []
+2026-06-08 20:19:25.624 [info] ccreq:f9c74faf.copilotmd | success | gpt-4o-mini-2024-07-18 | 798ms | [copilotLanguageModelWrapper]
+2026-06-08 20:19:25.923 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:19:25.926 [info] ccreq:2407a4c7.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 7659ms | [panel/editAgent]
+2026-06-08 20:19:36.987 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:19:36.991 [info] ccreq:f8156912.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 11011ms | [panel/editAgent]
+2026-06-08 20:19:40.673 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:19:40.682 [info] ccreq:438c53ee.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3605ms | [panel/editAgent]
+2026-06-08 20:19:40.688 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:19:41.397 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:19:41.398 [info] request done: requestId: [aa72083a-33fc-4ccc-90d4-79b73bdee309] model deployment ID: []
+2026-06-08 20:19:41.399 [info] ccreq:308440f5.copilotmd | success | gpt-4o-mini-2024-07-18 | 809ms | [copilotLanguageModelWrapper]
+2026-06-08 20:22:25.194 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:22:25.197 [info] ccreq:e89e94aa.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2949ms | [panel/editAgent]
+2026-06-08 20:22:33.643 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:22:33.645 [info] ccreq:4ac679a8.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 8392ms | [panel/editAgent]
+2026-06-08 20:22:36.906 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:22:36.908 [info] ccreq:a6c92329.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3176ms | [panel/editAgent]
+2026-06-08 20:22:41.206 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:22:41.209 [info] ccreq:89aff105.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 4245ms | [panel/editAgent]
+2026-06-08 20:22:41.224 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:22:41.414 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:22:41.417 [info] request done: requestId: [d8b0f29b-b265-483e-8282-dc373d3f73cf] model deployment ID: []
+2026-06-08 20:22:41.418 [info] ccreq:62565492.copilotmd | success | gpt-4o-mini-2024-07-18 | 784ms | [copilotLanguageModelWrapper]
+2026-06-08 20:24:05.501 [info] ccreq:3710265f.copilotmd | markdown
+2026-06-08 20:24:05.517 [info] ccreq:a95659b2.copilotmd | markdown
+2026-06-08 20:24:05.627 [warning] [relatedFiles] unknown language makefile
+2026-06-08 20:24:06.114 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:24:06.115 [info] request done: requestId: [11ead0be-c2a6-4b25-826b-76cfcacd2fcc] model deployment ID: []
+2026-06-08 20:24:06.283 [info] ccreq:21b70b31.copilotmd | success | nes-callisto-003 | 663ms | [XtabProvider]
+2026-06-08 20:24:39.688 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:24:39.690 [info] ccreq:d9470ba4.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2805ms | [panel/editAgent]
+2026-06-08 20:24:44.292 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:24:44.295 [info] ccreq:6ccd2aab.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 4475ms | [panel/editAgent]
+2026-06-08 20:24:48.387 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:24:48.390 [info] ccreq:7c64e9b3.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 4053ms | [panel/editAgent]
+2026-06-08 20:24:48.394 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:24:49.214 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:24:49.214 [info] request done: requestId: [e71f13c4-53a3-49f0-86de-3c672551e8a5] model deployment ID: []
+2026-06-08 20:24:49.215 [info] ccreq:585ea808.copilotmd | success | gpt-4o-mini-2024-07-18 | 799ms | [copilotLanguageModelWrapper]
+2026-06-08 20:25:15.217 [info] Fetched model metadata in 253ms 207148c7-9cf3-4454-a421-ec9bec233227
+2026-06-08 20:25:15.222 [info] ccreq:ac74216c.copilotmd | markdown
+2026-06-08 20:25:17.813 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:25:17.820 [info] ccreq:dcd7598f.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2384ms | [panel/editAgent]
+2026-06-08 20:25:20.088 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:25:20.090 [info] ccreq:6c47475f.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2228ms | [panel/editAgent]
+2026-06-08 20:25:22.289 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:25:22.292 [info] ccreq:f53b74e5.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2162ms | [panel/editAgent]
+2026-06-08 20:25:24.816 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:25:24.817 [info] ccreq:b25e2537.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2462ms | [panel/editAgent]
+2026-06-08 20:25:24.824 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:25:25.674 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:25:25.676 [info] request done: requestId: [4b644dcd-90b2-4049-bd70-bc3293c8b16c] model deployment ID: []
+2026-06-08 20:25:25.678 [info] ccreq:f353b9a8.copilotmd | success | gpt-4o-mini-2024-07-18 | 886ms | [copilotLanguageModelWrapper]
+2026-06-08 20:26:45.636 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:26:45.638 [info] ccreq:d339504c.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 4193ms | [panel/editAgent]
+2026-06-08 20:26:50.864 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:26:50.865 [info] request done: requestId: [1d3bcf31-f36d-459a-b1b4-53f8f803cda2] model deployment ID: []
+2026-06-08 20:26:50.865 [info] ccreq:d6c6bbfa.copilotmd | success | gpt-4o-mini-2024-07-18 | 792ms | [copilotLanguageModelWrapper]
+2026-06-08 20:26:54.658 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:26:54.661 [info] ccreq:d3d35750.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 8970ms | [panel/editAgent]
+2026-06-08 20:26:57.969 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:26:57.972 [info] ccreq:119de0d3.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 3196ms | [panel/editAgent]
+2026-06-08 20:26:58.409 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:26:58.412 [info] request done: requestId: [8bb216ab-080c-4e3e-aa7a-5a502d2c94ab] model deployment ID: []
+2026-06-08 20:26:58.413 [info] ccreq:be863fb0.copilotmd | success | gpt-4o-mini-2024-07-18 | 720ms | [copilotLanguageModelWrapper]
+2026-06-08 20:27:09.104 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:27:09.109 [info] ccreq:b93e2d00.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 11072ms | [panel/editAgent]
+2026-06-08 20:27:12.093 [info] [messagesAPI] message 0 returned. finish reason: [stop]
+2026-06-08 20:27:12.096 [info] ccreq:beeddd03.copilotmd | success | claude-haiku-4.5 -> claude-haiku-4-5-20251001 | 2894ms | [panel/editAgent]
+2026-06-08 20:27:12.105 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-08 20:27:12.882 [info] message 0 returned. finish reason: [stop]
+2026-06-08 20:27:12.883 [info] request done: requestId: [08cd7ba3-7f35-4463-a89d-f85ca4961e9e] model deployment ID: []
+2026-06-08 20:27:12.883 [info] ccreq:6d486c01.copilotmd | success | gpt-4o-mini-2024-07-18 | 812ms | [copilotLanguageModelWrapper]
+2026-06-08 20:36:56.332 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:09.614 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:16.041 [info] ccreq:2afaa48c.copilotmd | markdown
+2026-06-08 20:37:16.047 [warning] [relatedFiles] unknown language git-commit
+2026-06-08 20:37:16.067 [info] ccreq:87554336.copilotmd | markdown
+2026-06-08 20:37:16.143 [info] ccreq:a2b17484.copilotmd | markdown
+2026-06-08 20:37:16.154 [info] ccreq:0eb2a326.copilotmd | markdown
+2026-06-08 20:37:16.230 [info] ccreq:2d552ff7.copilotmd | markdown
+2026-06-08 20:37:16.241 [info] ccreq:f4607562.copilotmd | markdown
+2026-06-08 20:37:16.333 [info] ccreq:25792877.copilotmd | markdown
+2026-06-08 20:37:16.346 [info] ccreq:947af2b5.copilotmd | markdown
+2026-06-08 20:37:16.419 [info] ccreq:aaf12059.copilotmd | markdown
+2026-06-08 20:37:16.428 [info] ccreq:36449611.copilotmd | markdown
+2026-06-08 20:37:16.514 [info] ccreq:4ffe1133.copilotmd | markdown
+2026-06-08 20:37:16.526 [info] ccreq:15a3192d.copilotmd | markdown
+2026-06-08 20:37:16.535 [info] [fetchCompletions] Request a4285f49-823b-4f00-bb38-99247c29dbdc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 473.3707019998692ms
+2026-06-08 20:37:16.580 [info] ccreq:2ddc4021.copilotmd | markdown
+2026-06-08 20:37:16.684 [info] ccreq:53ab8778.copilotmd | markdown
+2026-06-08 20:37:16.696 [info] ccreq:c210ca37.copilotmd | markdown
+2026-06-08 20:37:16.731 [info] ccreq:e3411509.copilotmd | markdown
+2026-06-08 20:37:16.739 [info] ccreq:00cf8bec.copilotmd | markdown
+2026-06-08 20:37:16.804 [info] [fetchCompletions] Request e5fa67e5-e171-4f1c-8d6c-fbbe5c1ea9a3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 216.57804899988696ms
+2026-06-08 20:37:16.880 [info] ccreq:c648416c.copilotmd | markdown
+2026-06-08 20:37:16.893 [info] ccreq:48497409.copilotmd | markdown
+2026-06-08 20:37:16.949 [info] ccreq:48eb5303.copilotmd | markdown
+2026-06-08 20:37:17.016 [info] ccreq:5c23ad93.copilotmd | markdown
+2026-06-08 20:37:17.025 [info] ccreq:2ab7bc8f.copilotmd | markdown
+2026-06-08 20:37:17.136 [info] ccreq:f3c4032c.copilotmd | markdown
+2026-06-08 20:37:17.145 [info] ccreq:f4771953.copilotmd | markdown
+2026-06-08 20:37:17.235 [info] ccreq:6034b128.copilotmd | markdown
+2026-06-08 20:37:17.243 [info] ccreq:9c4c13e0.copilotmd | markdown
+2026-06-08 20:37:17.458 [info] [fetchCompletions] Request 6ad9c3db-138c-456b-acad-e68d33275801 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 211.21376600000076ms
+2026-06-08 20:37:17.559 [info] ccreq:11c9e030.copilotmd | markdown
+2026-06-08 20:37:22.120 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:22.252 [info] Logged in as sierrast91
+2026-06-08 20:37:23.093 [info] Got Copilot token for sierrast91
+2026-06-08 20:37:23.093 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-08 20:37:23.113 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-08 20:37:23.113 [info] copilot token sku: free_limited_copilot
+2026-06-08 20:37:23.115 [info] [code-referencing] Public code references are enabled.
+2026-06-08 20:37:23.116 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:23.117 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:23.908 [info] Fetched model metadata in 795ms 808211d8-9605-4af4-8974-75cfadacacf4
+2026-06-08 20:37:24.113 [info] ccreq:ea92897e.copilotmd | markdown
+2026-06-08 20:37:27.250 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:37:52.242 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:46:04.703 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:47:22.300 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:47:29.541 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 20:47:43.721 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 21:33:23.250 [info] Logged in as sierrast91
+2026-06-08 21:33:23.925 [info] Got Copilot token for sierrast91
+2026-06-08 21:33:23.925 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-08 21:33:23.958 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-08 21:33:23.958 [info] copilot token sku: free_limited_copilot
+2026-06-08 21:33:23.960 [info] [code-referencing] Public code references are enabled.
+2026-06-08 21:33:23.963 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 21:33:23.963 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 21:33:24.578 [info] Fetched model metadata in 620ms a0a21c5b-620e-4625-b3dc-c42c00edcad9
+2026-06-08 21:33:24.707 [info] ccreq:f2b28d19.copilotmd | markdown
+2026-06-08 22:08:01.127 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:08:38.132 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:08:54.707 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:11:14.727 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:12:20.819 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:12:22.766 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:14:38.049 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:15:15.458 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:15:19.182 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:16:57.696 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:17:01.271 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:18:28.653 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:20:07.000 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:20:12.709 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:21:46.238 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:23:33.045 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:23:57.692 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:25:05.852 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:25:09.208 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:27:47.118 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:28:09.267 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:28:24.061 [info] Logged in as sierrast91
+2026-06-08 22:28:24.618 [info] Got Copilot token for sierrast91
+2026-06-08 22:28:24.618 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-08 22:28:24.639 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-08 22:28:24.639 [info] copilot token sku: free_limited_copilot
+2026-06-08 22:28:24.642 [info] [code-referencing] Public code references are enabled.
+2026-06-08 22:28:24.645 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:28:24.645 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:28:25.320 [info] Fetched model metadata in 681ms c39ec2e6-1174-41a4-96df-b544551380aa
+2026-06-08 22:28:25.527 [info] ccreq:d78b7319.copilotmd | markdown
+2026-06-08 22:29:02.030 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:29:39.431 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:31:11.517 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:32:14.918 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:32:55.243 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:34:06.612 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:35:37.093 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:35:58.008 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:36:34.558 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:36:52.759 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:37:17.751 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:48:47.400 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:48:51.960 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:49:10.620 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:50:24.775 [info] ccreq:bd027b3d.copilotmd | markdown
+2026-06-08 22:50:24.787 [info] ccreq:46f94a53.copilotmd | markdown
+2026-06-08 22:50:25.352 [info] [fetchCompletions] Request ea60e23d-9d85-42f7-9f1d-def2edaf7e07 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 560.9317529983819ms
+2026-06-08 22:50:25.451 [info] ccreq:4af6e977.copilotmd | markdown
+2026-06-08 22:50:26.907 [info] Logged in as sierrast91
+2026-06-08 22:50:27.607 [info] Got Copilot token for sierrast91
+2026-06-08 22:50:27.607 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-08 22:50:27.638 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-08 22:50:27.638 [info] copilot token sku: free_limited_copilot
+2026-06-08 22:50:27.639 [info] [code-referencing] Public code references are enabled.
+2026-06-08 22:50:27.640 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:50:27.640 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-08 22:50:27.814 [info] message 0 returned. finish reason: [stop]
+2026-06-08 22:50:27.814 [info] request done: requestId: [ca215bff-8c96-4be6-9112-2b3423c64eeb] model deployment ID: []
+2026-06-08 22:50:27.993 [info] ccreq:1a52179c.copilotmd | success | nes-callisto-003 | 1105ms | [XtabProvider]
+2026-06-08 22:50:28.426 [info] Fetched model metadata in 788ms fda1dfbe-73d5-459d-88af-6fb1d2146cb1
+2026-06-08 22:50:28.627 [info] ccreq:f76be335.copilotmd | markdown

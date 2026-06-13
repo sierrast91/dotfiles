@@ -1,0 +1,109 @@
+2025-11-28 21:29:31.286 [info] [main] Log level: Info
+2025-11-28 21:29:31.286 [info] [main] Validating found git in: "git"
+2025-11-28 21:29:31.286 [info] [main] Using git "2.52.0" from "git"
+2025-11-28 21:29:31.286 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-28 21:29:31.286 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-28 21:29:31.286 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2025-11-28 21:29:31.286 [info] [Model][openRepository] Opened repository (path): /home/sy/dev/sy_stm/blender
+2025-11-28 21:29:31.286 [info] [Model][openRepository] Opened repository (real path): /home/sy/dev/sy_stm/blender
+2025-11-28 21:29:31.286 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-28 21:29:31.286 [info] > git config --get commit.template [2ms]
+2025-11-28 21:29:31.286 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-28 21:29:31.286 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:29:31.286 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-28 21:29:31.286 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-28 21:29:31.286 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2025-11-28 21:29:31.286 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-28 21:29:31.293 [info] > git status -z -uall [21ms]
+2025-11-28 21:29:31.300 [info] > git rev-parse --show-toplevel [12ms]
+2025-11-28 21:29:31.305 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-11-28 21:29:31.311 [info] > git config --get --local branch.main.vscode-merge-base [4ms]
+2025-11-28 21:29:31.311 [warning] [Git][config] git config failed: Failed to execute git
+2025-11-28 21:29:31.313 [info] > git rev-parse --show-toplevel [10ms]
+2025-11-28 21:29:31.313 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-28 21:29:31.314 [info] > git config --get commit.template [12ms]
+2025-11-28 21:29:31.315 [info] > git reflog main --grep-reflog=branch: Created from *. [2ms]
+2025-11-28 21:29:31.319 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:29:31.321 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-28 21:29:31.326 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-11-28 21:29:31.381 [info] > git status -z -uall [58ms]
+2025-11-28 21:29:31.696 [info] > git show --textconv :Core/Src/main.c [3ms]
+2025-11-28 21:29:31.697 [info] > git ls-files --stage -- Core/Src/main.c [0ms]
+2025-11-28 21:29:31.699 [info] > git cat-file -s 5ddb31b03e5a16cf22fedf58a452756e0385fccd [1ms]
+2025-11-28 21:29:31.715 [info] > git blame --root --incremental d3adcfaed54c775bd3be787aac183101907f934e -- Core/Src/main.c [1ms]
+2025-11-28 21:29:31.780 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-28 21:29:32.974 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:29:32.975 [info] > git config --get commit.template [11ms]
+2025-11-28 21:29:32.977 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-11-28 21:29:32.990 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 21:29:33.011 [info] > git status -z -uall [28ms]
+2025-11-28 21:29:35.465 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-28 21:29:51.563 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [28ms]
+2025-11-28 21:29:52.089 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-28 21:30:02.843 [info] > git show --textconv :Core/Inc/usart.h [3ms]
+2025-11-28 21:30:02.844 [info] > git ls-files --stage -- Core/Inc/usart.h [1ms]
+2025-11-28 21:30:02.847 [info] > git cat-file -s f3ce922291816b35c2d72dcb3745f1f0f28b7aa8 [1ms]
+2025-11-28 21:30:02.857 [info] > git blame --root --incremental d3adcfaed54c775bd3be787aac183101907f934e -- Core/Inc/usart.h [1ms]
+2025-11-28 21:30:03.616 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-28 21:30:05.545 [info] > git show --textconv :Core/Inc/usart.h [11ms]
+2025-11-28 21:30:05.547 [info] > git ls-files --stage -- Core/Inc/usart.h [3ms]
+2025-11-28 21:30:05.556 [info] > git cat-file -s f3ce922291816b35c2d72dcb3745f1f0f28b7aa8 [3ms]
+2025-11-28 21:30:06.465 [info] > git show --textconv :Core/Src/main.c [10ms]
+2025-11-28 21:30:06.467 [info] > git ls-files --stage -- Core/Src/main.c [3ms]
+2025-11-28 21:30:06.479 [info] > git cat-file -s 5ddb31b03e5a16cf22fedf58a452756e0385fccd [3ms]
+2025-11-28 21:30:28.945 [info] > git show --textconv :Core/Src/main.c [9ms]
+2025-11-28 21:30:28.947 [info] > git ls-files --stage -- Core/Src/main.c [4ms]
+2025-11-28 21:30:28.956 [info] > git cat-file -s 5ddb31b03e5a16cf22fedf58a452756e0385fccd [2ms]
+2025-11-28 21:32:05.724 [info] > git show --textconv :.vscode/launch.json [3ms]
+2025-11-28 21:32:05.726 [info] > git ls-files --stage -- .vscode/launch.json [3ms]
+2025-11-28 21:32:05.728 [info] > git hash-object -t tree /dev/null [2ms]
+2025-11-28 21:32:05.728 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/sy/dev/sy_stm/blender/.vscode/launch.json.git?%7B%22path%22%3A%22%2Fhome%2Fsy%2Fdev%2Fsy_stm%2Fblender%2F.vscode%2Flaunch.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-28 21:32:05.729 [info] > git hash-object -t tree /dev/null [1ms]
+2025-11-28 21:32:05.730 [warning] [GitFileSystemProvider][stat] File not found - git:/home/sy/dev/sy_stm/blender/.vscode/launch.json.git?%7B%22path%22%3A%22%2Fhome%2Fsy%2Fdev%2Fsy_stm%2Fblender%2F.vscode%2Flaunch.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-28 21:32:05.734 [info] > git blame --root --incremental d3adcfaed54c775bd3be787aac183101907f934e -- .vscode/launch.json [1ms]
+2025-11-28 21:32:05.734 [info] fatal: no such path .vscode/launch.json in d3adcfaed54c775bd3be787aac183101907f934e
+2025-11-28 21:32:06.636 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:32:06.647 [info] > git config --get commit.template [13ms]
+2025-11-28 21:32:06.648 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-28 21:32:06.663 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-28 21:32:06.681 [info] > git status -z -uall [26ms]
+2025-11-28 21:32:27.052 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:32:27.058 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-11-28 21:32:27.058 [info] > git config --get commit.template [13ms]
+2025-11-28 21:32:27.073 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 21:32:27.088 [info] > git status -z -uall [23ms]
+2025-11-28 21:33:14.614 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:33:14.614 [info] > git config --get commit.template [4ms]
+2025-11-28 21:33:14.615 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-11-28 21:33:14.629 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 21:33:14.642 [info] > git status -z -uall [21ms]
+2025-11-28 21:33:27.596 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:33:27.597 [info] > git config --get commit.template [11ms]
+2025-11-28 21:33:27.599 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-28 21:33:27.620 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-28 21:33:27.638 [info] > git status -z -uall [31ms]
+2025-11-28 21:39:42.034 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 21:39:42.035 [info] > git config --get commit.template [12ms]
+2025-11-28 21:39:42.036 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-28 21:39:42.050 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 21:39:42.069 [info] > git status -z -uall [26ms]
+2025-11-28 22:11:08.594 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 22:11:08.595 [info] > git config --get commit.template [7ms]
+2025-11-28 22:11:08.596 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-28 22:11:08.606 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-28 22:11:08.626 [info] > git status -z -uall [24ms]
+2025-11-28 22:11:16.906 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 22:11:16.906 [info] > git config --get commit.template [5ms]
+2025-11-28 22:11:16.906 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-11-28 22:11:16.918 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 22:11:16.934 [info] > git status -z -uall [24ms]
+2025-11-28 22:26:59.636 [info] > git config --get commit.template [1ms]
+2025-11-28 22:26:59.639 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 22:26:59.640 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-11-28 22:26:59.647 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-28 22:26:59.663 [info] > git status -z -uall [20ms]
+2025-11-28 22:27:13.214 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-28 22:27:13.215 [info] > git config --get commit.template [3ms]
+2025-11-28 22:27:13.216 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-28 22:27:13.226 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-28 22:27:13.248 [info] > git status -z -uall [28ms]

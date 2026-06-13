@@ -1,0 +1,8 @@
+2026-06-08 20:12:17.760 [info] StorageMainService: creating application shared storage
+2026-06-08 20:12:17.761 [info] [shared storage] Creating shared storage database at '/home/sy/.vscode-oss-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-06-08 20:12:17.762 [info] [shared storage] Initializing fallback application storage (path: /home/sy/.config/Code - OSS/User/globalStorage/state.vscdb)
+2026-06-08 20:12:17.780 [info] [shared storage] Fallback application storage initialized with 74 items
+2026-06-08 20:12:17.781 [info] update#setState disabled
+2026-06-08 20:12:17.781 [info] update#ctor - updates are disabled as there is no update URL
+2026-06-08 20:37:51.669 [info] Extension host with pid 46856 exited with code: 0, signal: unknown.
+2026-06-08 22:53:59.760 [info] Extension host with pid 45301 exited with code: 0, signal: unknown.

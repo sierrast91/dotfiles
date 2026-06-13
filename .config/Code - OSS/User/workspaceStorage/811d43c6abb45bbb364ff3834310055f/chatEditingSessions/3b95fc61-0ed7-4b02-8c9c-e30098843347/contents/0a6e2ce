@@ -1,0 +1,16 @@
+.PHONY: test clean
+
+test:
+	mkdir -p build
+	gcc test/test_server.c -o build/test_server
+	gcc test/test_client.c -o build/test_client
+	./build/test_server & ./build/test_client &
+
+
+test_lib:
+	mkdir -p build
+ 	gcc test/test_server_lib.c lib/tcp_server.c lib/tcp_client.c -pthread -o build/test_server_lib
+	./build/test_server_lib
+
+clean:
+	rm -rf build

@@ -1,4 +1,7 @@
+[general]
+import = ["~/.config/alacritty/catpuccin/catppuccin-mocha.toml"]
 
+# =======   FONT SETTINGS ======
 [font]
 size = 12
 
@@ -18,7 +21,24 @@ style = "Medium Italic"
 family = "JetBrains Mono Nerd Font"
 style = "Medium"
 
-[general]
-import = ["~/.config/alacritty/catpuccin/catppuccin-mocha.toml"]
+# ==== WINDOW OPTIONS ====
+[window]
+decorations = "full"
+opacity = 0.92
+dynamic_padding = true
+[window.padding]
+x = 6
+y = 6
 
+# ==== CURSOR ===
+[cursor]
 
+# ==== KEY BINDINGS =====
+[[keyboard.bindings]]
+key = "C"
+mods = "Control"
+action = "Copy"
+[[keyboard.bindings]]
+key = "V"
+mods = "Control"
+action = "Paste"

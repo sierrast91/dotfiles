@@ -1,0 +1,305 @@
+2026-06-13 23:49:16.929 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-06-13 23:49:16.929 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-06-13 23:49:16.929 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-06-13 23:49:16.929 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-06-13 23:49:16.929 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-06-13 23:49:16.929 [info] BYOK: fetching known models list
+2026-06-13 23:49:16.929 [info] Using the Electron fetcher.
+2026-06-13 23:49:16.929 [info] activationBlocker from 'languageModelAccess' took for 28ms
+2026-06-13 23:49:16.929 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:16.929 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:16.929 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:16.929 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:16.929 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:16.929 [info] [CopilotCLI] MCP server started. Lock file: /home/sy/.copilot/ide/afc071c6-aea9-4127-81d8-6f044a1e1159.lock
+2026-06-13 23:49:16.929 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-nHTB6q/mcp.sock#%2Fmcp
+2026-06-13 23:49:16.929 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-06-13 23:49:16.929 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-06-13 23:49:16.929 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-06-13 23:49:16.929 [info] Logged in as sierrast91
+2026-06-13 23:49:17.065 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-06-13 23:49:17.558 [info] Got Copilot token for sierrast91
+2026-06-13 23:49:17.558 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-13 23:49:17.564 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-06-13 23:49:17.592 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-13 23:49:17.592 [info] copilot token sku: free_limited_copilot
+2026-06-13 23:49:17.592 [info] ConversationFeature: Activating contributions
+2026-06-13 23:49:17.592 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-06-13 23:49:17.603 [info] Registering default platform agent...
+2026-06-13 23:49:17.604 [info] activationBlocker from 'conversationFeature' took for 889ms
+2026-06-13 23:49:17.609 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-06-13 23:49:17.610 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-06-13 23:49:17.611 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:17.611 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:17.615 [error] Failed to create database. Falling back to in-memory db: Error: unable to open database file
+2026-06-13 23:49:17.623 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:17.631 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:49:18.285 [info] Fetched model metadata in 1557ms 943ec095-ff91-41dc-bb09-4da021575160
+2026-06-13 23:49:18.421 [info] Latest entry: ccreq:latest.copilotmd
+2026-06-13 23:49:18.423 [info] ccreq:c6945bd6.copilotmd | markdown
+2026-06-13 23:49:18.681 [info] ConversationFeature: BYOK models available
+2026-06-13 23:49:18.681 [info] copilot token sku: free_limited_copilot
+2026-06-13 23:55:29.809 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:56:39.258 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:56:40.233 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:56:40.902 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:56:42.144 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:57:10.813 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:58:30.052 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:58:31.715 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-13 23:59:50.147 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:00:30.098 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:02:06.421 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:02:11.818 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:02:18.165 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:02:20.793 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:02:22.113 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:03:05.493 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:03:06.626 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:06:27.662 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:06:30.061 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:06:41.072 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:07:38.692 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:07:39.585 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:00.049 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:02.148 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:13.861 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:17.313 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:18.603 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:20.258 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:42.816 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:08:43.509 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:10:24.311 [info] Logged in as sierrast91
+2026-06-14 00:10:25.004 [info] Got Copilot token for sierrast91
+2026-06-14 00:10:25.004 [info] Copilot Chat: 0.50.1, VS Code: 1.122.1
+2026-06-14 00:10:25.023 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent. Has token: true
+2026-06-14 00:10:25.023 [info] copilot token sku: free_limited_copilot
+2026-06-14 00:10:25.025 [info] [code-referencing] Public code references are enabled.
+2026-06-14 00:10:25.025 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:10:25.025 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:10:25.816 [info] Fetched model metadata in 801ms f4265dbe-a717-44a3-9423-8fd2c7099ec4
+2026-06-14 00:10:26.026 [info] ccreq:64ebb5d8.copilotmd | markdown
+2026-06-14 00:11:49.015 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:12:02.752 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:12:03.535 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:12:54.868 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:13:04.646 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:15.869 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:21.084 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:29.225 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:34.910 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:41.141 [info] ccreq:b77f5e8c.copilotmd | markdown
+2026-06-14 00:14:41.174 [info] ccreq:ea2286e1.copilotmd | markdown
+2026-06-14 00:14:41.714 [info] [fetchCompletions] Request 08e966dd-7e71-40b8-b045-7844cf920ab7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 537.2782529999968ms
+2026-06-14 00:14:41.727 [info] ccreq:e007dd81.copilotmd | markdown
+2026-06-14 00:14:42.003 [info] ccreq:a0b61757.copilotmd | markdown
+2026-06-14 00:14:42.012 [info] ccreq:4b0a6154.copilotmd | markdown
+2026-06-14 00:14:42.261 [info] [fetchCompletions] Request e0cf3610-6171-47c6-9a11-9c54cdf8ea40 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 246.30377099988982ms
+2026-06-14 00:14:42.547 [info] ccreq:ca2ecc6c.copilotmd | markdown
+2026-06-14 00:14:42.839 [info] [fetchCompletions] Request 44fea03e-5ebf-49bc-aacb-45a27fa19a85 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 274.81763399997726ms
+2026-06-14 00:14:43.042 [info] ccreq:fcd83e26.copilotmd | markdown
+2026-06-14 00:14:50.056 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:14:50.862 [info] ccreq:40c1fc74.copilotmd | markdown
+2026-06-14 00:14:50.877 [info] ccreq:f0bb6654.copilotmd | markdown
+2026-06-14 00:14:51.135 [info] [fetchCompletions] Request d0b34747-ed53-4daa-99e0-69055eaf30a6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 253.63579099997878ms
+2026-06-14 00:14:51.248 [info] ccreq:ed0feb71.copilotmd | markdown
+2026-06-14 00:14:51.478 [info] ccreq:3a9a6cbc.copilotmd | markdown
+2026-06-14 00:14:51.487 [info] ccreq:911b50d7.copilotmd | markdown
+2026-06-14 00:14:51.542 [info] [fetchCompletions] Request 0b866df0-a270-4f62-be37-091da553eaa0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 283.4105410000775ms
+2026-06-14 00:14:51.652 [info] ccreq:0cc7eabc.copilotmd | markdown
+2026-06-14 00:14:53.109 [info] ccreq:601958a5.copilotmd | markdown
+2026-06-14 00:14:53.125 [info] ccreq:78e3c232.copilotmd | markdown
+2026-06-14 00:14:54.307 [info] ccreq:d285bc76.copilotmd | markdown
+2026-06-14 00:14:54.323 [info] ccreq:19efa824.copilotmd | markdown
+2026-06-14 00:14:54.615 [info] [fetchCompletions] Request cd77f1cb-babf-43e2-b95d-dc05599798ef at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 289.0407889999915ms
+2026-06-14 00:14:54.723 [info] ccreq:e71e4dab.copilotmd | markdown
+2026-06-14 00:14:54.725 [info] ccreq:c9f579d6.copilotmd | markdown
+2026-06-14 00:14:54.734 [info] ccreq:df45b41f.copilotmd | markdown
+2026-06-14 00:14:54.851 [info] ccreq:e201b3ae.copilotmd | markdown
+2026-06-14 00:14:54.860 [info] ccreq:5277a221.copilotmd | markdown
+2026-06-14 00:14:55.287 [info] ccreq:d3e0c7f9.copilotmd | markdown
+2026-06-14 00:14:55.310 [info] ccreq:e4a22e0c.copilotmd | markdown
+2026-06-14 00:14:55.329 [info] [fetchCompletions] Request 810c7ee5-49ba-4fcb-b938-8461555bd8b9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 267.7870829999447ms
+2026-06-14 00:14:55.440 [info] ccreq:1af7c9ae.copilotmd | markdown
+2026-06-14 00:14:55.645 [info] ccreq:056624ac.copilotmd | markdown
+2026-06-14 00:14:55.655 [info] ccreq:ad0796a8.copilotmd | markdown
+2026-06-14 00:14:55.945 [info] [fetchCompletions] Request b65063e1-c585-4ccb-a6a7-3ea08a344f22 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 287.3144219999667ms
+2026-06-14 00:14:56.057 [info] ccreq:cdae5031.copilotmd | markdown
+2026-06-14 00:14:56.354 [info] [fetchCompletions] Request 3f72ae66-d605-4176-ab42-075f5e5c70e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 285.92203400004655ms
+2026-06-14 00:14:56.489 [info] ccreq:4234ce28.copilotmd | markdown
+2026-06-14 00:15:22.419 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:16.777 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:20.765 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:21.547 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:38.765 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:39.435 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:53.825 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:16:54.612 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:17:11.307 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:17:13.286 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:17:24.469 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:19:28.868 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:19:33.216 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:19:36.982 [info] ccreq:d1b3cd75.copilotmd | markdown
+2026-06-14 00:19:36.995 [info] ccreq:940909cc.copilotmd | markdown
+2026-06-14 00:19:37.111 [info] ccreq:4420ec3a.copilotmd | markdown
+2026-06-14 00:19:37.116 [info] ccreq:d0263ce0.copilotmd | markdown
+2026-06-14 00:19:37.125 [info] ccreq:f4946484.copilotmd | markdown
+2026-06-14 00:19:37.408 [info] [fetchCompletions] Request 0497996c-8d59-473b-90a6-45230e5104e5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 287.8760450000409ms
+2026-06-14 00:19:37.491 [info] ccreq:5ce6da5e.copilotmd | markdown
+2026-06-14 00:19:39.497 [info] message 0 returned. finish reason: [stop]
+2026-06-14 00:19:39.498 [info] request done: requestId: [5bc6676c-2237-4b61-8cff-db51524b2336] model deployment ID: []
+2026-06-14 00:19:39.658 [info] ccreq:56edfca1.copilotmd | success | nes-callisto-003 | 429ms | [XtabProvider]
+2026-06-14 00:19:45.034 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:19:45.750 [info] ccreq:86eb4bc4.copilotmd | markdown
+2026-06-14 00:19:46.048 [info] message 0 returned. finish reason: [stop]
+2026-06-14 00:19:46.048 [info] request done: requestId: [7083e77b-fbb9-4d77-badb-2f762af01fb1] model deployment ID: []
+2026-06-14 00:19:46.050 [info] ccreq:112a1666.copilotmd | success | nes-callisto-003 | 204ms | [XtabProvider]
+2026-06-14 00:19:47.741 [info] ccreq:446ee69d.copilotmd | markdown
+2026-06-14 00:19:47.750 [info] ccreq:9f85536c.copilotmd | markdown
+2026-06-14 00:19:47.858 [info] ccreq:df2eefc5.copilotmd | markdown
+2026-06-14 00:19:47.866 [info] ccreq:4848e3b2.copilotmd | markdown
+2026-06-14 00:19:47.986 [info] [fetchCompletions] Request 883813eb-b49d-46f8-9f58-e61484b6e2d5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 234.7332709999755ms
+2026-06-14 00:19:47.994 [info] ccreq:655a4019.copilotmd | markdown
+2026-06-14 00:19:48.026 [info] ccreq:25cead1b.copilotmd | markdown
+2026-06-14 00:19:48.034 [info] ccreq:9733bffb.copilotmd | markdown
+2026-06-14 00:19:48.180 [info] ccreq:8ad99aa5.copilotmd | markdown
+2026-06-14 00:19:48.195 [info] ccreq:0688f21f.copilotmd | markdown
+2026-06-14 00:19:48.296 [info] [fetchCompletions] Request dbd974bd-bafa-4d9a-8aea-51bb2bbaa248 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 297.0968139998149ms
+2026-06-14 00:19:48.302 [info] ccreq:5978681e.copilotmd | markdown
+2026-06-14 00:19:48.312 [info] ccreq:731c4ec0.copilotmd | markdown
+2026-06-14 00:19:48.318 [info] ccreq:8e9ae746.copilotmd | markdown
+2026-06-14 00:19:48.544 [info] [fetchCompletions] Request 749f4d36-fa12-4d27-8a78-e78580d07516 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 235.3677060001064ms
+2026-06-14 00:19:48.601 [info] ccreq:b0dd9616.copilotmd | markdown
+2026-06-14 00:19:48.806 [info] [fetchCompletions] Request 090d51b0-595c-4a8b-95ba-9a2dbdfbb962 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 288.4464949998073ms
+2026-06-14 00:19:48.907 [info] ccreq:29934adb.copilotmd | markdown
+2026-06-14 00:19:49.938 [info] ccreq:858eb01c.copilotmd | markdown
+2026-06-14 00:19:50.814 [info] ccreq:19a715c5.copilotmd | markdown
+2026-06-14 00:19:50.821 [info] ccreq:23df059a.copilotmd | markdown
+2026-06-14 00:19:50.875 [info] ccreq:4f27aca6.copilotmd | markdown
+2026-06-14 00:19:50.882 [info] ccreq:0ea61eb8.copilotmd | markdown
+2026-06-14 00:19:51.044 [info] ccreq:188a4440.copilotmd | markdown
+2026-06-14 00:19:51.053 [info] ccreq:d2a32f49.copilotmd | markdown
+2026-06-14 00:19:51.055 [info] [fetchCompletions] Request 8335e863-54a6-4f32-acae-faffe72816fd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 233.37264499999583ms
+2026-06-14 00:19:51.057 [info] ccreq:8e6beaa0.copilotmd | markdown
+2026-06-14 00:19:51.197 [info] ccreq:0e69c6c0.copilotmd | markdown
+2026-06-14 00:19:51.205 [info] ccreq:e0171703.copilotmd | markdown
+2026-06-14 00:19:51.365 [info] [fetchCompletions] Request 74201885-ceac-4596-a855-7c876e147a8f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 306.63227399997413ms
+2026-06-14 00:19:51.369 [info] ccreq:f007eeaa.copilotmd | markdown
+2026-06-14 00:19:51.461 [info] ccreq:44e532ea.copilotmd | markdown
+2026-06-14 00:19:51.469 [info] ccreq:b87161e1.copilotmd | markdown
+2026-06-14 00:19:51.674 [info] [fetchCompletions] Request b2d1abe8-a4a4-4c0d-89a4-6c530e051f6b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 303.78961900016293ms
+2026-06-14 00:19:51.680 [info] ccreq:26795010.copilotmd | markdown
+2026-06-14 00:19:51.864 [info] ccreq:680a682a.copilotmd | markdown
+2026-06-14 00:19:51.874 [info] ccreq:2d9931a4.copilotmd | markdown
+2026-06-14 00:19:51.979 [info] [fetchCompletions] Request 223d8071-df32-40a7-85cc-71855aae4747 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 311.51995600014925ms
+2026-06-14 00:19:51.983 [info] ccreq:0064f20e.copilotmd | markdown
+2026-06-14 00:19:52.287 [info] [fetchCompletions] Request ed14f87f-4aeb-4623-ba83-f565cecfb5b3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 302.2388300001621ms
+2026-06-14 00:19:52.297 [info] ccreq:e6492bc3.copilotmd | markdown
+2026-06-14 00:19:52.368 [info] ccreq:1a043c98.copilotmd | markdown
+2026-06-14 00:19:52.374 [info] ccreq:af674d1a.copilotmd | markdown
+2026-06-14 00:19:52.696 [info] [fetchCompletions] Request bcd6208f-a3e4-4f26-9dd3-94e887747b32 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 321.64016199996695ms
+2026-06-14 00:19:52.700 [info] ccreq:6939272b.copilotmd | markdown
+2026-06-14 00:19:53.596 [info] ccreq:c9adc5de.copilotmd | markdown
+2026-06-14 00:19:53.603 [info] ccreq:02ffe6d0.copilotmd | markdown
+2026-06-14 00:19:53.621 [info] ccreq:3cf31d05.copilotmd | markdown
+2026-06-14 00:19:53.626 [info] ccreq:7429f932.copilotmd | markdown
+2026-06-14 00:19:53.779 [info] ccreq:959497a7.copilotmd | markdown
+2026-06-14 00:19:53.790 [info] ccreq:d8e69f25.copilotmd | markdown
+2026-06-14 00:19:53.823 [info] [fetchCompletions] Request 12b1ad54-df77-41f6-bd36-fc4633bd739e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 218.00161300017498ms
+2026-06-14 00:19:53.830 [info] ccreq:8154f28a.copilotmd | markdown
+2026-06-14 00:19:53.841 [info] ccreq:1ee73032.copilotmd | markdown
+2026-06-14 00:19:53.846 [info] ccreq:d112d879.copilotmd | markdown
+2026-06-14 00:19:53.979 [info] ccreq:ef71559f.copilotmd | markdown
+2026-06-14 00:19:53.987 [info] ccreq:41112bc6.copilotmd | markdown
+2026-06-14 00:19:54.130 [info] [fetchCompletions] Request 7e62065e-abf1-4245-aa68-216872275467 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 294.3475760000292ms
+2026-06-14 00:19:54.136 [info] ccreq:6a3b4165.copilotmd | markdown
+2026-06-14 00:19:54.441 [info] [fetchCompletions] Request bb5766ed-3926-4caf-84e1-b7f88142206e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 298.95085399993695ms
+2026-06-14 00:19:54.451 [info] ccreq:b3a4f474.copilotmd | markdown
+2026-06-14 00:19:54.460 [info] ccreq:9a2f0850.copilotmd | markdown
+2026-06-14 00:19:54.469 [info] ccreq:cff6de48.copilotmd | markdown
+2026-06-14 00:19:54.744 [info] [fetchCompletions] Request 28ac1d75-d9bf-496a-ac18-cfae6ed3a699 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.076716999989ms
+2026-06-14 00:19:54.846 [info] ccreq:286082c6.copilotmd | markdown
+2026-06-14 00:19:56.269 [info] ccreq:ef528058.copilotmd | markdown
+2026-06-14 00:21:43.097 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:21:43.783 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:22:47.279 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:23:05.964 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:23:12.014 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:23:13.960 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:23:27.222 [info] Fetched model metadata in 824ms 0b4a63e7-7fc7-4540-b0a1-d347c13cf272
+2026-06-14 00:23:27.430 [info] ccreq:04514a2a.copilotmd | markdown
+2026-06-14 00:24:16.894 [info] message 0 returned. finish reason: [stop]
+2026-06-14 00:24:16.896 [info] request done: requestId: [afd045c6-6e31-4829-a3ca-52fef2cdede9] model deployment ID: []
+2026-06-14 00:24:16.896 [info] ccreq:5602020f.copilotmd | success | gpt-4o-mini-2024-07-18 | 699ms | [title]
+2026-06-14 00:24:17.296 [info] message 0 returned. finish reason: [stop]
+2026-06-14 00:24:17.297 [info] request done: requestId: [192368ca-803c-4c2f-839a-1e3bda0aaab4] model deployment ID: []
+2026-06-14 00:24:17.298 [info] ccreq:be0d2c0d.copilotmd | success | gpt-4o-mini-2024-07-18 | 1093ms | [progressMessages]
+2026-06-14 00:24:17.500 [info] message 0 returned. finish reason: [stop]
+2026-06-14 00:24:17.501 [info] request done: requestId: [5060e9b0-ac10-4ad6-8e92-1f1c47d9ee2c] model deployment ID: []
+2026-06-14 00:24:17.501 [info] ccreq:ca763271.copilotmd | success | gpt-4o-mini-2024-07-18 | 1299ms | [progressMessages]
+2026-06-14 00:24:37.242 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:24:42.383 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:24:47.202 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:25:05.145 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:25:09.251 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:25:28.636 [info] message 0 returned. finish reason: [length]
+2026-06-14 00:25:28.637 [info] request done: requestId: [] model deployment ID: []
+2026-06-14 00:25:28.638 [info] ccreq:9cedd806.copilotmd | length | gemma4:latest | 72304ms | [copilotLanguageModelWrapper]
+2026-06-14 00:25:28.846 [info] [ToolCallingLoop] Stop hook result: shouldContinue=false, reasons=undefined
+2026-06-14 00:26:38.531 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:26:50.927 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:27:46.450 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:27:47.668 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:27:50.443 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:27:51.242 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:13.694 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:17.416 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:24.548 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:41.510 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:43.108 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:30:45.424 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:31:47.324 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:31:51.762 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:32:49.490 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:33:05.247 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:33:20.478 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:33:21.112 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:33:52.807 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:34:41.009 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:35:21.424 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:35:35.011 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:35:35.696 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:35:41.103 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:36:00.126 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:36:38.135 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:39:36.065 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:40:52.715 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:12.963 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:22.833 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:30.639 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:46.864 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:57.623 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:41:59.126 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:42:15.154 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:45:41.901 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:46:27.918 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:47:45.763 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:47:47.461 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:49:17.860 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:49:19.216 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:49:55.065 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:14.997 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:29.356 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:31.827 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:42.794 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:45.252 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:52.608 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:50:55.036 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:51:08.270 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:51:47.266 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:51:50.639 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:51:55.976 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:52:04.185 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:52:27.101 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-06-14 00:52:29.161 [error] Failed to get all sessions: Error: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js

@@ -1,0 +1,20 @@
+2026-06-08 20:14:55.262 [info] [getSessions] [all] starting
+2026-06-08 20:14:55.262 [info] [getSessions] [all] returned 0 session(s)
+2026-06-08 20:14:55.262 [info] [getSessions] [all] starting
+2026-06-08 20:14:55.262 [info] [getSessions] [all] returned 0 session(s)
+2026-06-08 20:14:55.262 [info] [getSessions] [all] starting
+2026-06-08 20:14:55.262 [info] [getSessions] [all] returned 0 session(s)
+2026-06-08 20:14:55.263 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 20:14:55.263 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-06-08 20:14:55.265 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 20:14:56.010 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 20:14:56.010 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 20:37:23.103 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 20:37:23.103 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 21:33:23.944 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 21:33:23.944 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 22:28:24.632 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 22:28:24.632 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 22:50:27.633 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-06-08 22:50:27.633 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-06-08 22:53:59.757 [info] Microsoft Authentication is deactivating...

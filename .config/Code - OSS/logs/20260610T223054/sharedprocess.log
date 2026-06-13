@@ -1,0 +1,10 @@
+2026-06-10 22:30:59.776 [info] Getting Manifest... mcu-debug.rtos-views
+2026-06-10 22:30:59.826 [info] Getting Manifest... mcu-debug.rtos-views
+2026-06-10 22:31:00.212 [info] Installing extension: mcu-debug.rtos-views {"productVersion":{"version":"1.122.1","date":"2026-05-29T09:25:37+02:00"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json","path":"/home/sy/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false}
+2026-06-10 22:31:00.214 [info] Extension is already requested to install mcu-debug.rtos-views vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json
+2026-06-10 22:31:01.444 [info] Extension signature verification result for mcu-debug.rtos-views: Success. Executed: true. Duration: 260ms.
+2026-06-10 22:31:01.491 [info] Extracted extension to file:///home/sy/.vscode-oss/extensions/mcu-debug.rtos-views-0.0.16-universal: mcu-debug.rtos-views
+2026-06-10 22:31:01.498 [info] Renamed to /home/sy/.vscode-oss/extensions/mcu-debug.rtos-views-0.0.16-universal
+2026-06-10 22:31:01.508 [info] Marked extension as removed mcu-debug.rtos-views-0.0.15-universal
+2026-06-10 22:31:01.514 [info] Extension installed successfully: mcu-debug.rtos-views vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json
+2026-06-10 22:31:01.514 [info] Extension installed successfully: mcu-debug.rtos-views vscode-userdata:/home/sy/.vscode-oss/extensions/extensions.json

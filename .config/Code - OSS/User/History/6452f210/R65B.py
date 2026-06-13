@@ -1,0 +1,6 @@
+from sim_vent.py import vent_circuit
+
+
+if __name__ == "__main__":
+    circuit = VentCircuit()
+    circuit.simulate()

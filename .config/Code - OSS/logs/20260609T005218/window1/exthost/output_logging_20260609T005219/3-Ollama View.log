@@ -1,0 +1,8 @@
+[2026-06-08T22:16:00.089Z] [ERROR] Failed to start codestral:latest: fetch failed
+TypeError: fetch failed
+	at node:internal/deps/undici/undici:14902:13
+	at async RJ.globalThis.fetch (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:643:23654)
+	at async t.OllamaApi._request (/home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/dist/extension.js:1:42168)
+	at async t.OllamaApi.startModel (/home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/dist/extension.js:1:41500)
+	at async t.OllamaProvider.startModel (/home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/dist/extension.js:1:19992)
+	at async /home/sy/.vscode-oss/extensions/oswaldodantas.ollama-view-0.1.0-universal/dist/extension.js:1:33137

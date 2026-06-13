@@ -1,0 +1,10 @@
+2025-11-28 21:29:29.320 [info] update#setState disabled
+2025-11-28 21:29:29.320 [info] update#ctor - updates are disabled as there is no update URL
+2025-11-28 23:52:22.984 [error] [UtilityProcessWorker]: terminated unexpectedly with code 15, signal: unknown
+2025-11-28 23:52:22.985 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 14791]: crashed with code 15 and reason 'killed'
+2025-11-28 23:52:22.985 [error] ptyHost terminated unexpectedly with code 15
+2025-11-28 23:52:22.986 [warning] [UtilityProcess type: ptyHost, pid: 14776]: unable to kill the process
+2025-11-28 23:52:22.991 [error] [UtilityProcess type: shared-process, pid: 14790]: crashed with code 15 and reason 'killed'
+2025-11-28 23:52:23.002 [info] Extension host with pid 14788 exited with code: 15, signal: unknown.
+2025-11-28 23:52:23.002 [error] [UtilityProcess id: 1, type: extensionHost, pid: 14788]: crashed with code 15 and reason 'killed'
+2025-11-28 23:52:23.003 [error] CodeWindow: renderer process gone (reason: clean-exit, code: <unknown>)

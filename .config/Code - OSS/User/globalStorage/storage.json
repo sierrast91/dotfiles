@@ -1,0 +1,136 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "6a13fdb9d1dece28627882dd90355be27b61677d3c4969660ab538fdebc45712",
+    "telemetry.devDeviceId": "26030dbe-55f8-4f31-a358-857d003c08a3",
+    "backupWorkspaces": {
+        "workspaces": [
+            {
+                "id": "4982341f219c0e9084df9dc50ef195b2",
+                "configURIPath": "file:///home/sy/.config/Code%20-%20OSS/User/agent-sessions.code-workspace"
+            }
+        ],
+        "folders": [
+            {
+                "folderUri": "file:///home/sy/dev/clang/c_web"
+            },
+            {
+                "folderUri": "file:///home/sy/dev"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1781385678581"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/sy": "__default__profile__",
+            "file:///home/sy/dev/sy_stm/blender": "__default__profile__",
+            "file:///home/sy/dev/clang/c_web": "__default__profile__",
+            "file:///home/sy/dev/clang/c_lung": "__default__profile__",
+            "file:///home/sy/dev/sy_vent": "__default__profile__",
+            "file:///home/sy/dev": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1781385678581": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/sy/dev",
+            "backupPath": "/home/sy/.config/Code - OSS/Backups/3556c5f83a200d4973c4f487b1d230e3",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 958,
+                "height": 523
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#121314",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 552,
+            "auxiliaryBarWidth": 702,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 552,
+            "auxiliaryBarWidth": 702,
+            "workspaces": {
+                "a1031b45d7bf657417a73b5bef61fe70": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "0f4b2e8295c522d70af6b962ec0eb049": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "811d43c6abb45bbb364ff3834310055f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "4982341f219c0e9084df9dc50ef195b2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "ed027a8ee22f450f6607433f09371ef6": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "e321d0a918f851a9939b6b2d57536598": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "e7c33d2b1d8c66a99e8c0a38280dcfaa": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    },
+    "userDataProfiles": [
+        {
+            "location": "builtin/agents",
+            "name": "Agents",
+            "useDefaultFlags": {
+                "settings": true,
+                "keybindings": true,
+                "prompts": true,
+                "mcp": true,
+                "languageModels": true,
+                "snippets": true,
+                "tasks": true,
+                "extensions": true
+            }
+        }
+    ]
+}
