@@ -52,7 +52,6 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- NVIDIA driving the display (desktop GPU), same as Omarchy's nvidia.lua for
 -- GSP cards (RTX 20xx+). For GTX 10xx and older use NVD_BACKEND=egl instead.
 -- GBM_BACKEND is intentionally not set anymore (breaks Firefox on current drivers).
--- Remove this block entirely on a laptop where the iGPU drives the screen.
 hl.env("NVD_BACKEND", "direct")
 hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
@@ -248,13 +247,11 @@ hl.bind("PRINT", run("grim -g \"$(slurp)\" - | wl-copy"))
 bind("comma",         run("makoctl dismiss"))
 bind("SHIFT + comma", run("makoctl dismiss --all"))
 
--- Multimedia keys for volume and brightness
+-- Volume keys
 hl.bind("XF86AudioRaiseVolume",  run("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume",  run("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),      { locked = true, repeating = true })
 hl.bind("XF86AudioMute",         run("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),     { locked = true, repeating = true })
 hl.bind("XF86AudioMicMute",      run("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),   { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessUp",   run("brightnessctl -e4 -n2 set 5%+"),                  { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown", run("brightnessctl -e4 -n2 set 5%-"),                  { locked = true, repeating = true })
 
 -- Media keys (playerctl)
 hl.bind("XF86AudioNext",  run("playerctl next"),       { locked = true })

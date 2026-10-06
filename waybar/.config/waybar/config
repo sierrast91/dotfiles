@@ -22,7 +22,6 @@
     "memory",
     "disk",
     "hyprland/language",
-    "battery",
     "clock",
     "tray",
     "custom/exit"

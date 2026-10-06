@@ -22,13 +22,12 @@ git
 stow
 ttf-jetbrains-mono-nerd
 
-# Audio / media / brightness
+# Audio / media
 pipewire
 pipewire-pulse
 wireplumber
 pavucontrol
 playerctl
-brightnessctl
 
 # Screenshots / clipboard
 grim
