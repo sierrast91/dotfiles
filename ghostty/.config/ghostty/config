@@ -1,0 +1,27 @@
+# Ghostty — default terminal (alacritty stays installed as a fallback)
+# All options: `ghostty +show-config --default --docs`
+
+theme = Catppuccin Mocha
+
+font-family = "JetBrainsMono Nerd Font"
+font-size = 12
+
+background-opacity = 0.92
+window-padding-x = 6
+window-padding-y = 6
+window-padding-balance = true
+window-decoration = none
+confirm-close-surface = false
+resize-overlay = never
+
+cursor-style = block
+cursor-style-blink = false
+
+# One background process: new windows open instantly
+gtk-single-instance = true
+
+# Fix general slowness on Hyprland (from Omarchy,
+# https://github.com/ghostty-org/ghostty/discussions/3224)
+async-backend = epoll
+
+# Copy/paste: Ctrl+Shift+C / Ctrl+Shift+V (defaults). Plain Ctrl+C stays "interrupt".

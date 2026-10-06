@@ -12,6 +12,7 @@ qt5-wayland
 qt6-wayland
 
 # Terminal / shell / tools
+ghostty
 alacritty
 zsh
 tmux

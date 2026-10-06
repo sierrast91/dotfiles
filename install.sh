@@ -5,7 +5,7 @@
 set -euo pipefail
 
 DOTFILES="$(cd "$(dirname "$0")" && pwd)"
-PACKAGES=(zsh git hypr waybar wofi alacritty tmux lazygit htop xdg)
+PACKAGES=(zsh git hypr waybar wofi ghostty alacritty tmux lazygit htop xdg)
 NVIM_REPO="${NVIM_REPO:-https://github.com/sierrast91/nvim-config.git}"
 BACKUP="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
 

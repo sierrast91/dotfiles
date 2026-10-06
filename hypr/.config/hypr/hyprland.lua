@@ -4,7 +4,7 @@
 --
 -- Layout and keybindings follow Omarchy's defaults (https://github.com/basecamp/omarchy,
 -- default/hypr/*.lua) without depending on Omarchy itself. Colors are Catppuccin Mocha
--- to match alacritty/waybar/wofi.
+-- to match ghostty/waybar/wofi.
 
 ------------------
 ---- MONITORS ----
@@ -22,7 +22,7 @@ hl.monitor({
 ---- MY PROGRAMS ----
 ---------------------
 
-local terminal = "alacritty"
+local terminal = "ghostty"
 local browser  = "firefox"
 local menu     = "wofi --show drun"
 

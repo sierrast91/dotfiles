@@ -9,7 +9,8 @@ Catppuccin Mocha everywhere.
 | `hypr`      | `hyprland.lua`, `hyprpaper.conf`       |
 | `waybar`    | bar config, modules, Catppuccin style  |
 | `wofi`      | launcher style                         |
-| `alacritty` | terminal + vendored Catppuccin theme   |
+| `ghostty`   | default terminal (Catppuccin Mocha)    |
+| `alacritty` | fallback terminal + vendored theme     |
 | `zsh`       | `.zshenv` + `.config/zshell/.zshrc` (zinit, p10k) |
 | `tmux`, `lazygit`, `htop`, `git`, `xdg` | the rest  |
 
