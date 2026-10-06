@@ -1,0 +1,41 @@
+# Packages this rice needs (official repos). One per line, # for comments.
+# Your full machine list is saved separately by scripts/save-packages.sh.
+
+# Hyprland session
+hyprland
+hyprpaper
+xdg-desktop-portal-hyprland
+waybar
+wofi
+mako
+qt5-wayland
+qt6-wayland
+
+# Terminal / shell / tools
+alacritty
+zsh
+tmux
+neovim
+lazygit
+htop
+git
+stow
+ttf-jetbrains-mono-nerd
+
+# Audio / media / brightness
+pipewire
+pipewire-pulse
+wireplumber
+pavucontrol
+playerctl
+brightnessctl
+
+# Screenshots / clipboard
+grim
+slurp
+wl-clipboard
+
+# Network / misc
+networkmanager
+xdg-user-dirs
+firefox

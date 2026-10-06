@@ -1,0 +1,30 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 4,
+
+  "include": [
+    "~/.config/waybar/modules.json"
+  ],
+
+  "modules-left": [
+    "custom/appmenu",
+    "hyprland/workspaces"
+  ],
+  "modules-center": [
+    "hyprland/window"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "cpu",
+    "memory",
+    "disk",
+    "hyprland/language",
+    "battery",
+    "clock",
+    "tray",
+    "custom/exit"
+  ]
+}

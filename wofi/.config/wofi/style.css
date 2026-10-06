@@ -1,0 +1,35 @@
+/* Catppuccin Mocha */
+* {
+  border-radius: 3px;
+  border: none;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 18px;
+}
+
+window {
+  background-color: rgba(30, 30, 46, 0.95); /* base */
+  border: 2px solid #cba6f7;                /* mauve */
+}
+
+#input {
+  margin: 6px;
+  padding: 0.25em;
+  background-color: #313244; /* surface0 */
+  color: #cdd6f4;            /* text */
+}
+
+#entry {
+  padding: 0.25em;
+}
+
+#text {
+  color: #cdd6f4;
+}
+
+#entry:selected {
+  background-color: #cba6f7;
+}
+
+#text:selected {
+  color: #1e1e2e;
+}

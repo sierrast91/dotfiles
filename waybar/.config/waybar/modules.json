@@ -29,7 +29,7 @@
     "custom/appmenu": {
         "format": "Apps",
         "tooltip-format": "Left: Open the application launcher",
-        "on-click": "rofi -show drun -replace",
+        "on-click": "wofi --show drun",
         "tooltip": false
     },
     
@@ -37,7 +37,7 @@
     "custom/exit": {
         "format": "",
         "tooltip-format": "Powermenu",
-        "on-click": "wlogout -b 4",
+        "on-click": "command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'",
         "tooltip": false
     },
 
@@ -84,6 +84,11 @@
         "path": "/",
         "on-click": "alacritty -e htop"
     }, 
+
+    // Keyboard layout
+    "hyprland/language": {
+        "format": "{short}"
+    },
 
     // Group Hardware
     "group/hardware": {
@@ -165,7 +170,7 @@
     "user": {
         "format": "{user}",
         "interval": 60,
-        "icon": false,
+        "icon": false
     },
 
     // Idle Inhibator

@@ -1,0 +1,35 @@
+[general]
+import = ["~/.config/alacritty/themes/catppuccin-mocha.toml"]
+
+# ======= FONT =======
+[font]
+size = 12
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Medium"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Medium Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style = "Bold Italic"
+
+# ==== WINDOW ====
+[window]
+decorations = "None"
+opacity = 0.92
+dynamic_padding = true
+
+[window.padding]
+x = 6
+y = 6
+
+# Copy/paste stay on the defaults: Ctrl+Shift+C / Ctrl+Shift+V.
+# (Binding plain Ctrl+C to Copy breaks Ctrl+C = interrupt in the shell.)

@@ -1,0 +1,10 @@
+# Leftovers from the old layout (whole ~/.config was committed). Everything
+# real now lives in per-app stow packages; never add ~/.config wholesale again.
+/.config/
+
+# App caches/state that should never be committed
+Cache/
+*Cache*/
+logs/
+*.log
+.zcompdump*
