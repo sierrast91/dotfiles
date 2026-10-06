@@ -1,14 +1,11 @@
-# Read by every zsh (login, interactive, scripts) before anything else.
-# Keep this small: env vars only.
+# ~/.zshenv — the ONLY zsh file that has to live in $HOME.
+# zsh reads it first for every shell; all it does is point zsh at
+# ~/.config/zshell, where .zshrc holds everything else.
+# Don't add more here: put settings in ~/.config/zshell/.zshrc.
 
 export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 
-# zsh looks for .zprofile/.zshrc here (must be set in ~/.zshenv to take effect)
 export ZDOTDIR="$XDG_CONFIG_HOME/zshell"
-
-export EDITOR="nvim"
-export VISUAL="$EDITOR"
-

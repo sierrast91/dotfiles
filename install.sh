@@ -54,6 +54,15 @@ link_dotfiles() {
         echo "   $pkg"
     done
 
+    # Old zsh files that are now dead (ZDOTDIR points to ~/.config/zshell)
+    for f in .zprofile .zshrc .zlogin; do
+        if [ -e "$HOME/$f" ] && [ ! -L "$HOME/$f" ]; then
+            mkdir -p "$BACKUP"
+            mv "$HOME/$f" "$BACKUP/$f"
+            echo "   moved unused ~/$f -> $BACKUP/$f"
+        fi
+    done
+
     if [ ! -e "$HOME/.config/nvim" ]; then
         echo ":: Cloning neovim config from $NVIM_REPO"
         git clone "$NVIM_REPO" "$HOME/.config/nvim"
