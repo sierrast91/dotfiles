@@ -15,6 +15,8 @@ Catppuccin Mocha everywhere.
 
 Neovim lives in its own repo (`sierrast91/nvim-config`) and is cloned by `install.sh`.
 
+Coming from the old layout (whole `.config` stowed)? Read [MIGRATING.md](MIGRATING.md) first.
+
 ## How it's laid out (and why the old setup ate Electron caches)
 
 Each top-level folder is a [GNU Stow](https://www.gnu.org/software/stow/) *package* that mirrors
